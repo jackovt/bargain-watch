@@ -3445,5 +3445,25 @@
     "notes": "Sold out per morning report; restock candidate only. Hammertone rather than black; outside dimensions, mounting requirements, shipping and Kobalt compatibility not confirmed.",
     "status": "lead",
     "verification": "Previously reported manufacturer listing; sold out; historical low unverified"
+  },
+  {
+    "name": "SafeRacks SR-4x4-HRT-24 hammertone 4x4 overhead garage rack",
+    "cat": [
+      "Garage Storage",
+      "Workshop Organization",
+      "Overhead Garage Storage"
+    ],
+    "store": "Garage Giant",
+    "price": 74.95,
+    "prior": null,
+    "low": null,
+    "url": "https://garagegiantusa.com/products/saferacks-sr-4x4-hrt-24",
+    "notes": "Meets $80 good-price target, not $60 exceptional target. Listed in stock with free contiguous US shipping; estimated ship Nov 29–Dec 3, before tax. No coupon indicated. Hammertone gray, listed 48 x 48 in, adjustable 24–45 in drop, 250 lb total rack rating, five hooks, ceiling brackets span two joists, limited lifetime warranty. Confirm actual outside dimensions, ceiling structure/joist compatibility and delivered total; not confirmed fit with existing racks. Distinct SR SKU from sold-out MR listing. Seller's $139.95 comparison is not verified street history; no genuine discount percentage claimed. Garage Basics also lists exact SKU at $74.95.",
+    "status": "offer",
+    "target": 80,
+    "history": "https://garagebasics.com/products/saferacks-4x4-overhead-storage-rack-with-24-45-inch-drop-hammertone",
+    "snapshot": "2026-11-28 09:06 ET",
+    "verification": "Retailer page checked Nov 28: price and advertised stock/shipping verified; historical low, checkout total and fit unverified",
+    "link_type": "model listing"
   }
 ]
