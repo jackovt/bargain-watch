@@ -1,0 +1,3369 @@
+[
+  {
+    "name": "CRAFTSMAN CMST60402 rolling tower",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Tools",
+      "Workshop Organization"
+    ],
+    "store": "Amazon",
+    "price": 89,
+    "prior": 139,
+    "low": 89,
+    "url": "https://www.amazon.com/dp/B0914JX266",
+    "notes": "Three-piece tower",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/craftsman-cmst60402/",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "CRAFTSMAN CMST60408 drawer tower",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Tools",
+      "Workshop Organization"
+    ],
+    "store": "Lowe’s",
+    "price": 99,
+    "prior": 178.94,
+    "low": null,
+    "url": "https://www.lowes.com/pd/5020337673",
+    "notes": "Comparison is component total; MyLowe’s membership",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt DWST08020 parts organizer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Home Depot",
+    "price": 19.98,
+    "prior": 32.98,
+    "low": 19.98,
+    "url": "https://www.homedepot.com/p/313818239",
+    "notes": "",
+    "status": "offer",
+    "target": 10,
+    "history": "https://toolbuck.com/tool/dewalt-dwst08020/",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt DWST08330 three drawers",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Acme Tools",
+    "price": 99,
+    "prior": 144,
+    "low": 99,
+    "url": "https://www.acmetools.com/dewalt-toughsystem-20-3-drawers-unit-dwst08330/076174835304.html",
+    "notes": "Limited history",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Kobalt 19045 rolling workbench",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Lowe’s",
+    "price": 298,
+    "prior": 398,
+    "low": 298,
+    "url": "https://www.lowes.com/pd/5013467719",
+    "notes": "46 inch, nine drawers",
+    "status": "offer",
+    "target": 200,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "US General 27-inch cabinet 58721",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 284.99,
+    "prior": 379.99,
+    "low": 284.99,
+    "url": "https://go.harborfreight.com/coupons/2026/11/184735-003/",
+    "notes": "25% in-store coupon through Nov 30",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "US General 42-inch cabinet 70367",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 449.99,
+    "prior": 599.99,
+    "low": 449.99,
+    "url": "https://go.harborfreight.com/coupons/2026/11/184735-003/",
+    "notes": "In-store coupon",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "US General 56-inch cabinet 70341",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 674.99,
+    "prior": 899.99,
+    "low": 674.99,
+    "url": "https://go.harborfreight.com/coupons/2026/11/184735-003/",
+    "notes": "In-store coupon",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "US General 72-inch cabinet 70314",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 1274.99,
+    "prior": 1699.99,
+    "low": 1274.99,
+    "url": "https://www.harborfreight.com/72-in-x-22-in-triple-bank-roll-cab-series-3-slate-gray-70314.html",
+    "notes": "25% in-store coupon",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Fleximounts GR507CL shelving",
+    "cat": [
+      "Garage Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Fleximounts",
+    "price": 85.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Fleximounts+GR507CL+shelving",
+    "notes": "Conflicting indexed prices; checkout unverified",
+    "status": "lead",
+    "target": 60,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "HDX 27-gallon tote",
+    "cat": [
+      "Bins & Containers",
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Home Depot",
+    "price": 6.97,
+    "prior": null,
+    "low": null,
+    "url": "https://www.homedepot.com/s/HDX%2027%20gallon%20tote",
+    "notes": "",
+    "status": "offer",
+    "target": 6,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "IRIS 64 drawer cabinet",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer unconfirmed",
+    "price": 42.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=IRIS+64+drawer+cabinet",
+    "notes": "Previously reported price",
+    "status": "lead",
+    "target": 25,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Nelko P21 label maker",
+    "cat": [
+      "Electronics",
+      "Garage Storage",
+      "Label Makers",
+      "Workshop Organization"
+    ],
+    "store": "Retailer unconfirmed",
+    "price": 15.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Nelko+P21+label+maker",
+    "notes": "",
+    "status": "lead",
+    "target": 15,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "JET 24-inch parallel clamps 70424 (pair)",
+    "cat": [
+      "Clamps",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Acme Tools",
+    "price": 79.99,
+    "prior": 175.98,
+    "low": null,
+    "url": "https://www.acmetools.com/jet-24-in-parallel-clamp-70424/019907704249.html",
+    "notes": "BOGO; comparison is previous retailer price for two",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "JET 31-inch parallel clamps 70431 (pair)",
+    "cat": [
+      "Clamps",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Acme Tools",
+    "price": 83.99,
+    "prior": 199.98,
+    "low": null,
+    "url": "https://www.acmetools.com/jet-31in-parallel-clamp-70431/019907704317.html",
+    "notes": "BOGO",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "JET 40-inch parallel clamps 70440 (pair)",
+    "cat": [
+      "Clamps",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Acme Tools",
+    "price": 104.99,
+    "prior": 231.98,
+    "low": null,
+    "url": "https://www.acmetools.com/jet-40-in-parallel-clamp-70440/019907704409.html",
+    "notes": "BOGO",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Dremel 4000-1/25",
+    "cat": [
+      "Art & Craft Supplies",
+      "DIY",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 49,
+    "prior": 84.99,
+    "low": 49,
+    "url": "https://www.amazon.com/dp/B0CWBY5Z2M",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/dremel-4000-1-25/",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt DXV09P shop vacuum",
+    "cat": [
+      "DIY",
+      "Dust Collection",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Amazon",
+    "price": 79.98,
+    "prior": 134.65,
+    "low": 69.98,
+    "url": "https://www.amazon.com/dp/B07BYDT7XX",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt DWS780 miter saw",
+    "cat": [
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Lowe’s",
+    "price": 399,
+    "prior": 499,
+    "low": 399,
+    "url": "https://www.lowes.com/pd/5013817811",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Kobalt SM1817LW miter saw",
+    "cat": [
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Lowe’s",
+    "price": 99,
+    "prior": 149,
+    "low": 99,
+    "url": "https://www.lowes.com/pd/5013962665",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DOYLE 57737 bench vise",
+    "cat": [
+      "Metalworking",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 89.99,
+    "prior": 149.99,
+    "low": 89.99,
+    "url": "https://hardtowait.com/item/57737",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Titanium Easy Flux 125 welder",
+    "cat": [
+      "Metalworking",
+      "Welding"
+    ],
+    "store": "Harbor Freight",
+    "price": 109.99,
+    "prior": null,
+    "low": 104.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Titanium+Easy+Flux+125+welder",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "VULCAN flux core wire 2 lb",
+    "cat": [
+      "Metalworking",
+      "Welding"
+    ],
+    "store": "Harbor Freight",
+    "price": 12.49,
+    "prior": 24.99,
+    "low": 12.49,
+    "url": "https://www.google.com/search?tbm=shop&q=VULCAN+flux+core+wire+2+lb",
+    "notes": "",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Flashforge Creator 5",
+    "cat": [
+      "3D Printers",
+      "3D Printing"
+    ],
+    "store": "Flashforge",
+    "price": 499,
+    "prior": 599,
+    "low": null,
+    "url": "https://www.flashforge.com/products/flashforge-creator-5",
+    "notes": "Manufacturer price confirmed in stock. Reported code C5CREATOR10 may reduce price by $10; checkout not tested. Ends Nov 30. Previous official promotional price used as benchmark, not MSRP.",
+    "status": "offer",
+    "target": null,
+    "history": "https://3dprinting.com/deals/",
+    "snapshot": "2026-11-27 16:08 ET",
+    "verification": "Retailer price confirmed; specialist reports year low; coupon unverified",
+    "link_type": "model listing",
+    "link_retailer": "Flashforge"
+  },
+  {
+    "name": "Inland black PLA 2kg",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Micro Center",
+    "price": 14.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Inland+black+PLA+2kg",
+    "notes": "In-store; $7.50/kg",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Elegoo Rapid PETG per kg",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": 7,
+    "url": "https://www.google.com/search?tbm=shop&q=Elegoo+Rapid+PETG+per+kg",
+    "notes": "Historical benchmark only",
+    "status": "target",
+    "target": 7,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Magnani Italia watercolor paper 5 sheets",
+    "cat": [
+      "Art & Craft Supplies",
+      "Bookbinding",
+      "Paper & Bookbinding Supplies"
+    ],
+    "store": "Jerry’s Artarama",
+    "price": 24.84,
+    "prior": 33.095,
+    "low": null,
+    "url": "https://www.jerrysartarama.com/magnani-1404-italia-watercolor-paper-buy-3-get-2-free-140lb-cold-press-22x30-pack-5",
+    "notes": "Comparison normalized from earlier ten-sheet offer",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Excel Blades supplies",
+    "cat": [
+      "Art & Craft Supplies",
+      "Bookbinding",
+      "Paper & Bookbinding Supplies"
+    ],
+    "store": "Excel Blades",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Excel+Blades+supplies",
+    "notes": "Reported 30% off $50+ with BFCM30%; exclusions; no exact SKU history",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Meta Quest 3S 128GB",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "Standalone VR",
+      "VR Headsets"
+    ],
+    "store": "Target / Amazon",
+    "price": 297,
+    "prior": null,
+    "low": 200,
+    "url": "https://www.target.com/s?searchTerm=meta+quest+3s",
+    "notes": "Reported $50 gift card; effective $247, not cash savings",
+    "status": "offer",
+    "target": 225,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Meta Quest 3 512GB",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "Standalone VR",
+      "VR Headsets"
+    ],
+    "store": "Various",
+    "price": 600,
+    "prior": null,
+    "low": null,
+    "url": "https://www.meta.com/quest/quest-3/",
+    "notes": "Prior gift-card bundle effective $425",
+    "status": "offer",
+    "target": 450,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Pimax Crystal Light",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "VR Headsets"
+    ],
+    "store": "Pimax",
+    "price": 859,
+    "prior": 899,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Pimax+Crystal+Light",
+    "notes": "Dedicated PCVR",
+    "status": "offer",
+    "target": 700,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bigscreen Beyond 2",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "VR Headsets"
+    ],
+    "store": "Bigscreen",
+    "price": 959,
+    "prior": 959,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Bigscreen+Beyond+2",
+    "notes": "Accessory promotion; separate controllers/base stations",
+    "status": "offer",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "PSVR2 + PC adapter",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "VR Headsets"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=PSVR2+%2B+PC+adapter",
+    "notes": "Combined price target",
+    "status": "target",
+    "target": 350,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Steam Frame",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "Standalone VR",
+      "VR Headsets"
+    ],
+    "store": "Steam",
+    "price": 1059,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Steam+Frame",
+    "notes": "Previously reported price; availability unverified",
+    "status": "lead",
+    "target": 900,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Three Strong Hold cabinets — lot 56",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?bp=510469&id=29113",
+    "notes": "Indexed bid only; Blairs VA; Dec 7; 15% premium; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Two steel rolling cabinets — lot 129",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?bp=510576&id=29116",
+    "notes": "Indexed bid; Blairs VA; Dec 7; 15% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Five rolling shelving units",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "AllSurplus",
+    "price": 150,
+    "prior": null,
+    "low": null,
+    "url": "https://prod-seo.allsurplus.com/en/asset/54929/226",
+    "notes": "Opening bid; Sterling VA; Nov 29; 12.5% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "nuArc three-drawer art cabinet",
+    "cat": [
+      "Art & Craft Supplies",
+      "Art & Paper Storage",
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "AllSurplus",
+    "price": 100,
+    "prior": null,
+    "low": null,
+    "url": "https://www.allsurplus.com/en/asset/713/22243",
+    "notes": "Indexed bid; Fredericksburg; Nov 30; 12.5% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Lista / Vidmar industrial drawers",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Surplus",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?q=Lista+%2F+Vidmar+industrial+drawers+auction+Virginia",
+    "notes": "No qualifying listing identified",
+    "status": "target",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Overhead 4x8 garage rack",
+    "cat": [
+      "Garage Storage",
+      "Overhead Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Overhead+4x8+garage+rack",
+    "notes": "",
+    "status": "target",
+    "target": 100,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Airtight filament storage per spool",
+    "cat": [
+      "3D Printing",
+      "Bins & Containers",
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Airtight+filament+storage+per+spool",
+    "notes": "",
+    "status": "target",
+    "target": 5,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Shallow flat-file cabinet",
+    "cat": [
+      "Art & Craft Supplies",
+      "Art & Paper Storage",
+      "Bookbinding",
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Shallow+flat-file+cabinet",
+    "notes": "",
+    "status": "target",
+    "target": 50,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Worx WG545.9 blower",
+    "cat": [
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 39.99,
+    "prior": 68.14,
+    "low": 39.28,
+    "url": "https://www.google.com/search?tbm=shop&q=Worx+WG545.9+blower",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Greenworks CS24L02 mini chainsaw",
+    "cat": [
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 59.99,
+    "prior": 99.89,
+    "low": 59.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Greenworks+CS24L02+mini+chainsaw",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Craftsman CMST17803 single drawer",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 29.67,
+    "prior": 34.98,
+    "low": 29.67,
+    "url": "https://www.lowes.com/pd/5017410881",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "model listing",
+    "link_retailer": "Lowe’s"
+  },
+  {
+    "name": "Craftsman CMST60964M organizer 3-pack",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 17.98,
+    "prior": null,
+    "low": 13.08,
+    "url": "https://www.lowes.com/pd/1001276808",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "model listing",
+    "link_retailer": "Lowe’s"
+  },
+  {
+    "name": "Craftsman CMST40730 30 drawer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 29.98,
+    "prior": null,
+    "low": null,
+    "url": "https://www.lowes.com/pd/1000578345",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "model listing",
+    "link_retailer": "Lowe’s"
+  },
+  {
+    "name": "DeWalt DWST82826",
+    "cat": [
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 149.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.homedepot.com/p/328010975",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "model listing",
+    "link_retailer": "Home Depot"
+  },
+  {
+    "name": "Husky 77 inch shelving",
+    "cat": [
+      "Garage Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 199,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Husky+77+inch+shelving",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Husky 10 tote rack",
+    "cat": [
+      "Garage Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 228.7,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Husky+10+tote+rack",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DWST82800 rail",
+    "cat": [
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 21.41,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DWST82800+rail",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "VEVOR 48 bin organizer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 32.22,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=VEVOR+48+bin+organizer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Akro-Mils 26 drawer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 37.14,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Akro-Mils+26+drawer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "IRIS 10 drawer cart",
+    "cat": [
+      "Art & Paper Storage",
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 59.49,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=IRIS+10+drawer+cart",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DWST17803 deep drawer",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 35.91,
+    "prior": null,
+    "low": 22.96,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DWST17803+deep+drawer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCS714B saw",
+    "cat": [
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Retailer not retained",
+    "price": 299,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCS714B+saw",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "NIIMBOT B1 label maker",
+    "cat": [
+      "Electronics",
+      "Garage Storage",
+      "Label Makers",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 22.79,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=NIIMBOT+B1+label+maker",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Plano 4 tier shelving",
+    "cat": [
+      "Garage Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 24.21,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Plano+4+tier+shelving",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bessey KREX2450 clamps",
+    "cat": [
+      "Clamps",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Retailer not retained",
+    "price": 189.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Bessey+KREX2450+clamps",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DWMT17002",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 48.98,
+    "prior": null,
+    "low": 48.98,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DWMT17002",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bosch GWS18V-8-2N grinder",
+    "cat": [
+      "Metalworking",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 119,
+    "prior": null,
+    "low": 119,
+    "url": "https://www.google.com/search?tbm=shop&q=Bosch+GWS18V-8-2N+grinder",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bosch GXL18V-241B22 combo",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 139.99,
+    "prior": 260,
+    "low": 139.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Bosch+GXL18V-241B22+combo",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Greenworks CS24L00",
+    "cat": [
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 61.09,
+    "prior": 105.89,
+    "low": 43.47,
+    "url": "https://www.google.com/search?tbm=shop&q=Greenworks+CS24L00",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Elegoo silk PLA per kg",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Retailer not retained",
+    "price": 10.44,
+    "prior": null,
+    "low": 8.15,
+    "url": "https://www.google.com/search?tbm=shop&q=Elegoo+silk+PLA+per+kg",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Elegoo CF PLA per kg",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Retailer not retained",
+    "price": 12.09,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Elegoo+CF+PLA+per+kg",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCS383B",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 396.75,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCS383B",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Fleming 64 drawer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 47.15,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Fleming+64+drawer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Craftsman CMST60420",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 159,
+    "prior": null,
+    "low": 126.65,
+    "url": "https://www.google.com/search?tbm=shop&q=Craftsman+CMST60420",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Craftsman CMST20880",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 138.98,
+    "prior": null,
+    "low": 89.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Craftsman+CMST20880",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Fleximounts OHK48B-E",
+    "cat": [
+      "Garage Storage",
+      "Overhead Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 152.49,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Fleximounts+OHK48B-E",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Braun 59227 magnetic light",
+    "cat": [
+      "Tools",
+      "Workshop Lighting"
+    ],
+    "store": "Harbor Freight",
+    "price": 17.99,
+    "prior": 29.99,
+    "low": 17.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Braun+59227+magnetic+light",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bosch PL1632 planer",
+    "cat": [
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Retailer not retained",
+    "price": 99.99,
+    "prior": 139,
+    "low": 85.73,
+    "url": "https://www.google.com/search?tbm=shop&q=Bosch+PL1632+planer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Greenworks CS40L05 chainsaw",
+    "cat": [
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 139.99,
+    "prior": 258.49,
+    "low": 139.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Greenworks+CS40L05+chainsaw",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Greenworks CS40L515-00 kit",
+    "cat": [
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 209.99,
+    "prior": 349.99,
+    "low": 209.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Greenworks+CS40L515-00+kit",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "SUNLU filament per kg",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Retailer not retained",
+    "price": 8.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=SUNLU+filament+per+kg",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "APACHE 3800 case",
+    "cat": [
+      "Bins & Containers",
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 22.99,
+    "prior": 39.99,
+    "low": 22.99,
+    "url": "https://www.google.com/search?tbm=shop&q=APACHE+3800+case",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "BAUER 71007 cutoff wheels",
+    "cat": [
+      "Metalworking",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 4.46,
+    "prior": 8.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=BAUER+71007+cutoff+wheels",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "WARRIOR 56434 heat gun",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 9.86,
+    "prior": 19.99,
+    "low": 9,
+    "url": "https://www.google.com/search?tbm=shop&q=WARRIOR+56434+heat+gun",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "AMES 63985 IR thermometer",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 11.49,
+    "prior": 22.99,
+    "low": 11.49,
+    "url": "https://www.google.com/search?tbm=shop&q=AMES+63985+IR+thermometer",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bosch GRD18V-127N drill",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 169.99,
+    "prior": 299,
+    "low": 169.99,
+    "url": "https://www.google.com/search?tbm=shop&q=Bosch+GRD18V-127N+drill",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "US General 30 inch cart",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 217.49,
+    "prior": null,
+    "low": 189.99,
+    "url": "https://www.google.com/search?tbm=shop&q=US+General+30+inch+cart",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Flashforge Creator 5 Pro",
+    "cat": [
+      "3D Printers",
+      "3D Printing"
+    ],
+    "store": "Flashforge",
+    "price": 649,
+    "prior": 749,
+    "low": null,
+    "url": "https://www.flashforge.com/products/flashforge-creator-5-pro",
+    "notes": "Manufacturer price confirmed in stock. Reported code C5CREATOR10 may reduce price by $10; checkout not tested. Ends Nov 30. Previous official promotional price used as benchmark, not MSRP.",
+    "status": "offer",
+    "target": null,
+    "history": "https://3dprinting.com/deals/",
+    "snapshot": "2026-11-27 16:08 ET",
+    "verification": "Retailer price confirmed; specialist reports year low; coupon unverified",
+    "link_type": "model listing",
+    "link_retailer": "Flashforge"
+  },
+  {
+    "name": "Dremel Stylo+ 2050-15",
+    "cat": [
+      "Art & Craft Supplies",
+      "DIY",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 27.98,
+    "prior": 39.98,
+    "low": 27.98,
+    "url": "https://www.google.com/search?tbm=shop&q=Dremel+Stylo%2B+2050-15",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCB205-2 batteries",
+    "cat": [
+      "Batteries & Chargers",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 101.27,
+    "prior": 169,
+    "low": 95.2,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCB205-2+batteries",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "STOREHOUSE 68238 organizer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 14.99,
+    "prior": 19.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=STOREHOUSE+68238+organizer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "STOREHOUSE 94375 wall bins",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 14.99,
+    "prior": 19.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=STOREHOUSE+94375+wall+bins",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "YUKON 58516 wall organizer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 9.99,
+    "prior": 13.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=YUKON+58516+wall+organizer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "AVANTI 59292 airbrush",
+    "cat": [
+      "Art & Craft Supplies",
+      "Painting & Finishing"
+    ],
+    "store": "Harbor Freight",
+    "price": 21.99,
+    "prior": 29.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=AVANTI+59292+airbrush",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCK252D2 combo",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 199,
+    "prior": 299,
+    "low": 199,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCK252D2+combo",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCB324-4 batteries",
+    "cat": [
+      "Batteries & Chargers",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 129,
+    "prior": 178.93,
+    "low": 124.99,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCB324-4+batteries",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Grizzly G0940",
+    "cat": [
+      "Woodworking",
+      "Workshop Machinery"
+    ],
+    "store": "Retailer not retained",
+    "price": 699,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Grizzly+G0940",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCBP034-2 batteries",
+    "cat": [
+      "Batteries & Chargers",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 110.99,
+    "prior": null,
+    "low": 79,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCBP034-2+batteries",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Bosch EXBA18V-40",
+    "cat": [
+      "Batteries & Chargers",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 79,
+    "prior": 149,
+    "low": 79,
+    "url": "https://www.google.com/search?tbm=shop&q=Bosch+EXBA18V-40",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "ICON G2 70421 ratchet",
+    "cat": [
+      "Automotive Tools",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 32.99,
+    "prior": 54.99,
+    "low": 32.99,
+    "url": "https://www.google.com/search?tbm=shop&q=ICON+G2+70421+ratchet",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "ICON G2 70436 ratchet",
+    "cat": [
+      "Automotive Tools",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 44.99,
+    "prior": 74.99,
+    "low": 44.99,
+    "url": "https://www.google.com/search?tbm=shop&q=ICON+G2+70436+ratchet",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "ICON G2 70437 ratchet",
+    "cat": [
+      "Automotive Tools",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 71.99,
+    "prior": 119.99,
+    "low": 71.99,
+    "url": "https://www.google.com/search?tbm=shop&q=ICON+G2+70437+ratchet",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCW210D1 sander",
+    "cat": [
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Retailer not retained",
+    "price": 109,
+    "prior": 166.27,
+    "low": 99,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCW210D1+sander",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCD996B drill",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 129,
+    "prior": 209,
+    "low": 99,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCD996B+drill",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCK251D2 combo",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 199,
+    "prior": 249,
+    "low": 199,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCK251D2+combo",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "US General mini toolbox",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 14.99,
+    "prior": null,
+    "low": 9.98,
+    "url": "https://www.google.com/search?tbm=shop&q=US+General+mini+toolbox",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DWST14830 organizer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 19.97,
+    "prior": null,
+    "low": 15.92,
+    "url": "https://www.homedepot.com/p/301869332",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "model listing",
+    "link_retailer": "Home Depot"
+  },
+  {
+    "name": "Brother PT-N20 label maker",
+    "cat": [
+      "Electronics",
+      "Garage Storage",
+      "Label Makers",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 19.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Brother+PT-N20+label+maker",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "HARDY 68504 gloves",
+    "cat": [
+      "DIY",
+      "Safety & PPE"
+    ],
+    "store": "Harbor Freight",
+    "price": 7,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=HARDY+68504+gloves",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "HARDY 68511 gloves",
+    "cat": [
+      "DIY",
+      "Safety & PPE"
+    ],
+    "store": "Harbor Freight",
+    "price": 8.49,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=HARDY+68511+gloves",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "HARDY 70712 gloves",
+    "cat": [
+      "DIY",
+      "Safety & PPE"
+    ],
+    "store": "Harbor Freight",
+    "price": 7,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=HARDY+70712+gloves",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "HARDY 66374 gloves",
+    "cat": [
+      "DIY",
+      "Safety & PPE"
+    ],
+    "store": "Harbor Freight",
+    "price": 1.5,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=HARDY+66374+gloves",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "WEN DP1062V drill press",
+    "cat": [
+      "Metalworking",
+      "Tools",
+      "Woodworking",
+      "Workshop Machinery"
+    ],
+    "store": "Retailer not retained",
+    "price": 173.38,
+    "prior": 203.98,
+    "low": 173.38,
+    "url": "https://www.google.com/search?tbm=shop&q=WEN+DP1062V+drill+press",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Dremel VersaTip 2000-7",
+    "cat": [
+      "Art & Craft Supplies",
+      "DIY",
+      "Electronics",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 38.49,
+    "prior": 53.14,
+    "low": 38.49,
+    "url": "https://www.google.com/search?tbm=shop&q=Dremel+VersaTip+2000-7",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Dremel 8150-N/20",
+    "cat": [
+      "Art & Craft Supplies",
+      "DIY",
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 59,
+    "prior": 79.97,
+    "low": 59,
+    "url": "https://www.google.com/search?tbm=shop&q=Dremel+8150-N%2F20",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Elegoo PLA 10kg",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Retailer not retained",
+    "price": 89.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Elegoo+PLA+10kg",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Creality K1 Max",
+    "cat": [
+      "3D Printers",
+      "3D Printing"
+    ],
+    "store": "Retailer not retained",
+    "price": 549,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Creality+K1+Max",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "CENTRAL PNEUMATIC 62300 spray gun",
+    "cat": [
+      "Painting & Finishing",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 7.98,
+    "prior": 16.99,
+    "low": 7.98,
+    "url": "https://www.google.com/search?tbm=shop&q=CENTRAL+PNEUMATIC+62300+spray+gun",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "STOREHOUSE 67598 heat shrink",
+    "cat": [
+      "Electronics"
+    ],
+    "store": "Harbor Freight",
+    "price": 3.29,
+    "prior": 6.99,
+    "low": 3.29,
+    "url": "https://www.google.com/search?tbm=shop&q=STOREHOUSE+67598+heat+shrink",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "FRANKLIN 58324 moving blanket",
+    "cat": [
+      "DIY"
+    ],
+    "store": "Harbor Freight",
+    "price": 4.79,
+    "prior": 9.99,
+    "low": 4.79,
+    "url": "https://www.google.com/search?tbm=shop&q=FRANKLIN+58324+moving+blanket",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "US General 74256 hanging cabinet",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Harbor Freight",
+    "price": 74.99,
+    "prior": 99.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=US+General+74256+hanging+cabinet",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "ICON magnetic mat",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 17.99,
+    "prior": null,
+    "low": 12.49,
+    "url": "https://www.google.com/search?tbm=shop&q=ICON+magnetic+mat",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "VULCAN OmniPro 220",
+    "cat": [
+      "Metalworking",
+      "Welding"
+    ],
+    "store": "Harbor Freight",
+    "price": 849.99,
+    "prior": null,
+    "low": 769.99,
+    "url": "https://www.google.com/search?tbm=shop&q=VULCAN+OmniPro+220",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DCD445B drill",
+    "cat": [
+      "Tools"
+    ],
+    "store": "Retailer not retained",
+    "price": 274.9,
+    "prior": null,
+    "low": 196.25,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DCD445B+drill",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Klein 55832MB MODbox pouch",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Amazon",
+    "price": 12.49,
+    "prior": 24.98,
+    "low": 12.49,
+    "url": "https://www.amazon.com/dp/B0CLYPSRXY",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "JET 70412 12 inch clamp pair",
+    "cat": [
+      "Clamps",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Acme Tools",
+    "price": 69.99,
+    "prior": 181.98,
+    "low": null,
+    "url": "https://www.acmetools.com/jet-12in-parallel-clamp-70412/019907704126.html",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt DWST08300 toolbox",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Home Depot",
+    "price": 59.98,
+    "prior": 89,
+    "low": 59.98,
+    "url": "https://www.homedepot.com/p/312135916",
+    "notes": "Earlier reported snapshot; not reverified. Previously reported historical low.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Werner FS204P2026 ladder",
+    "cat": [
+      "DIY"
+    ],
+    "store": "Lowe’s",
+    "price": 29,
+    "prior": 49,
+    "low": null,
+    "url": "https://www.lowes.com/pd/5019562455",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Greenmade 27 gallon totes 8 pack",
+    "cat": [
+      "Bins & Containers",
+      "Garage Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 79.99,
+    "prior": 83.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Greenmade+27+gallon+totes+8+pack",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "DeWalt DWST14925 organizer",
+    "cat": [
+      "Garage Storage",
+      "Small Parts & Hardware Storage",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 14.88,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=DeWalt+DWST14925+organizer",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Fleximounts GR507CS shelving",
+    "cat": [
+      "Garage Storage",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Retailer not retained",
+    "price": 89.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.fleximounts.com/35.4-inch-width-modular-garage-shelves-with-wooden-shelves",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported",
+    "link_retailer": "Fleximounts"
+  },
+  {
+    "name": "Meta Quest 3S 256GB",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "Standalone VR",
+      "VR Headsets"
+    ],
+    "store": "Retailer not retained",
+    "price": 382,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Meta+Quest+3S+256GB",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Pimax Crystal Super",
+    "cat": [
+      "Electronics",
+      "PCVR",
+      "VR Headsets"
+    ],
+    "store": "Retailer not retained",
+    "price": 1439,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Pimax+Crystal+Super",
+    "notes": "Earlier reported snapshot; not reverified.",
+    "status": "lead",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Comgrow PETG 6 pack (purchased)",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "Retailer not retained",
+    "price": 47.49,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Comgrow+PETG+6+pack+%28purchased%29",
+    "notes": "Earlier reported snapshot; not reverified. Already purchased.",
+    "status": "purchased",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Smith System mobile cabinet",
+    "cat": [
+      "Art & Paper Storage",
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "Surplus auction",
+    "price": 49,
+    "prior": null,
+    "low": null,
+    "url": "https://www.allsurplus.com/en/asset/5376/19",
+    "notes": "Chesterfield; Nov 30; 12.5% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Shop Fox 3HP dust collector",
+    "cat": [
+      "Dust Collection",
+      "Local Auctions & Surplus",
+      "Woodworking",
+      "Workshop Machinery"
+    ],
+    "store": "Surplus auction",
+    "price": 260,
+    "prior": null,
+    "low": null,
+    "url": "https://www.govdeals.com/en/asset/5352/19",
+    "notes": "Chesterfield; Nov 30; 12.5% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "JET dust collector lot 5371",
+    "cat": [
+      "Dust Collection",
+      "Local Auctions & Surplus",
+      "Woodworking",
+      "Workshop Machinery"
+    ],
+    "store": "Surplus auction",
+    "price": 100,
+    "prior": null,
+    "low": null,
+    "url": "https://www.govdeals.com/en/asset/5371/19",
+    "notes": "Chesterfield; Nov 30; 12.5% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "JET dust collector lot 5372",
+    "cat": [
+      "Dust Collection",
+      "Local Auctions & Surplus",
+      "Woodworking",
+      "Workshop Machinery"
+    ],
+    "store": "Surplus auction",
+    "price": 100,
+    "prior": null,
+    "low": null,
+    "url": "https://www.govdeals.com/en/asset/5372/19",
+    "notes": "Chesterfield; Nov 30; 12.5% premium",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "VCU two lateral filing cabinets",
+    "cat": [
+      "Art & Paper Storage",
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "Surplus auction",
+    "price": 40,
+    "prior": null,
+    "low": null,
+    "url": "https://govauctions.app/auction/1-lot-of-2-5-drawer-lateral-files-virginia-govdeals-5270-3954",
+    "notes": "Richmond; Dec 1; premium unconfirmed",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Ketner machine shop auction",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Metalworking",
+      "Workshop Machinery",
+      "Workshop Organization"
+    ],
+    "store": "Surplus auction",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?q=Ketner+machine+shop+auction+auction+Virginia",
+    "notes": "Dec 5; no premium; 4% card fee",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "ATX Chesterfield auction",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "Surplus auction",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?q=ATX+Chesterfield+auction+auction+Virginia",
+    "notes": "Nov 29; fees unconfirmed",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Norfolk plastics shop liquidation",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Metalworking",
+      "Workshop Machinery",
+      "Workshop Organization"
+    ],
+    "store": "Surplus auction",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://peoples-onlineauctions.com/auctions/W35XhCAvUt08Va5G6vfa/a/Custom-Plastic-Fabrication-Shop-Liquidation-Located-In-Norfolk-VA",
+    "notes": "Dec 7; 17% premium; pickup Dec 9",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt material rack — lot 64",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29113&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Rolling drying rack — lot 69",
+    "cat": [
+      "Art & Paper Storage",
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29113&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Two DNA rolling toolboxes — lot 126",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Two black rolling cabinets — lot 128",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Two US General carts — lot 130",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Two US General carts — lot 131",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 30,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Craftsman and US General toolboxes — lot 132",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Hallowell steel shelving pallet — lot 140",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Ten storage containers — lot 141",
+    "cat": [
+      "Bins & Containers",
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29116&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Uline tool cabinet — lot 163",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29124&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "Uline steel shelving — lot 172",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "IRS Auctions",
+    "price": 10,
+    "prior": null,
+    "low": null,
+    "url": "https://www.irsauctions.com/lots/?id=29124&pg=details",
+    "notes": "Blairs VA; Dec 7; 15% premium; indexed bid; as-is",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-26/27",
+    "verification": "previous report; not live checked",
+    "link_type": "previously reported"
+  },
+  {
+    "name": "DeWalt DCS356M1 oscillating tool 4Ah kit",
+    "cat": [
+      "DIY",
+      "Tools"
+    ],
+    "store": "Home Depot",
+    "price": 99,
+    "prior": 199,
+    "low": 99,
+    "url": "https://www.homedepot.com/p/341367667",
+    "notes": "4Ah battery and charger. No code; limit 3. Free shipping previously reported; local inventory unverified. Low in tracker since Sep 6, 2026; previously reached Oct 26.",
+    "status": "offer",
+    "target": null,
+    "history": "https://wasitever.com/a/dewalt/dcs356m1/hd/",
+    "snapshot": "2026-11-27 16:08 ET",
+    "verification": "Retailer price confirmed; independent 80-day comparison, not lifetime low",
+    "link_type": "model listing",
+    "link_retailer": "Home Depot"
+  },
+  {
+    "name": "WoodRiver 147258P parallel clamp set (4 clamps + 4 blocks)",
+    "cat": [
+      "Clamps",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Woodcraft",
+    "price": 99.99,
+    "prior": 199.99,
+    "low": null,
+    "url": "https://www.woodcraft.com/products/groz-parallel-clamp-set-8-piece",
+    "notes": "Nov 25 deal guide reports $99.99; older retailer page $199.99. Verify current cart; shipping and expiration unknown.",
+    "status": "lead",
+    "target": null,
+    "history": "https://aliminalobject.com/black-friday-2026",
+    "snapshot": "2026-11-27 16:08 ET",
+    "verification": "Reported clearance; prior retailer listing corroborated, current price and lifetime low unverified",
+    "link_type": "model listing",
+    "link_retailer": "Woodcraft"
+  },
+  {
+    "name": "Greenworks GPW1903A 1900 PSI pressure washer",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 99.99,
+    "prior": 152.98,
+    "low": 99.99,
+    "url": "https://www.amazon.com/dp/B0DC11BZKC",
+    "notes": "Tracked since Nov 2024; $20 below prior Black Friday low of $119.99; tracker checked 4:12 PM ET. No coupon shown. Confirm shipping and stock.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/greenworks-gpw1903a/",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Tracker checked November 27; retailer checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "DeWalt DCK206D1P1 two impact wrench kit",
+    "cat": [
+      "Automotive Tools",
+      "DIY",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 299,
+    "prior": 399,
+    "low": 299,
+    "url": "https://www.amazon.com/dp/B0H75T66K5",
+    "notes": "DCF891 and DCF913, 5Ah and 2Ah batteries, charger and bag. Tracked since July 2026 only; first recorded drop today. Tracker checked 10:02 AM ET. No coupon shown.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/dewalt-dck206d1p1/",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Tracker checked November 27; retailer checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Metal rolling shelf - lot 28",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Doodlebugs / HiBid",
+    "price": 3,
+    "prior": null,
+    "low": null,
+    "url": "https://hibid.com/lot/333017208/metal-rolling-shelf",
+    "notes": "36 x 14 inches; preliminary high bid, not purchase price. Gwynn VA, closes Dec 4; pickup Dec 6 10 AM-1 PM by appointment. 15% premium, 5.3% tax per terms; as-is, untested unless stated.",
+    "status": "auction",
+    "target": null,
+    "history": "https://hibid.com/catalog/797949/gwynns-island-tool-sale",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Auction listing checked; bid may change",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Metal shelf on wheels - lot 100",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "Doodlebugs / HiBid",
+    "price": 2,
+    "prior": null,
+    "low": null,
+    "url": "https://hibid.com/lot/333017281/metal-shelf",
+    "notes": "Shelf only, no contents; preliminary high bid, not purchase price. Gwynn VA, closes Dec 4; pickup Dec 6 10 AM-1 PM by appointment. 15% premium, 5.3% tax per terms; as-is, untested unless stated.",
+    "status": "auction",
+    "target": null,
+    "history": "https://hibid.com/catalog/797949/gwynns-island-tool-sale",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Auction listing checked; bid may change",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Craftsman toolbox - lot 95",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Doodlebugs / HiBid",
+    "price": 3,
+    "prior": null,
+    "low": null,
+    "url": "https://hibid.com/lot/333017276/craftsman-toolbox",
+    "notes": "Model not specified; preliminary high bid, not purchase price. Gwynn VA, closes Dec 4; pickup Dec 6 10 AM-1 PM by appointment. 15% premium, 5.3% tax per terms; as-is, untested unless stated.",
+    "status": "auction",
+    "target": null,
+    "history": "https://hibid.com/catalog/797949/gwynns-island-tool-sale",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Auction listing checked; bid may change",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Central Machinery bench drill press - lot 26",
+    "cat": [
+      "Local Auctions & Surplus",
+      "Metalworking",
+      "Tools",
+      "Woodworking",
+      "Workshop Machinery"
+    ],
+    "store": "Doodlebugs / HiBid",
+    "price": 2,
+    "prior": null,
+    "low": null,
+    "url": "https://hibid.com/lot/333017206/central-machinery-bench-drill-press",
+    "notes": "Exact model not verified; preliminary high bid, not purchase price. Gwynn VA, closes Dec 4; pickup Dec 6 10 AM-1 PM by appointment. 15% premium, 5.3% tax per terms; as-is, untested unless stated.",
+    "status": "auction",
+    "target": null,
+    "history": "https://hibid.com/catalog/797949/gwynns-island-tool-sale",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Auction listing checked; bid may change",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Dremel 4000 with case - lot 9",
+    "cat": [
+      "Art & Craft Supplies",
+      "DIY",
+      "Local Auctions & Surplus",
+      "Tools"
+    ],
+    "store": "Doodlebugs / HiBid",
+    "price": 2,
+    "prior": null,
+    "low": null,
+    "url": "https://hibid.com/lot/333017189/dremel-4000",
+    "notes": "Used; accessories in case; preliminary high bid, not purchase price. Gwynn VA, closes Dec 4; pickup Dec 6 10 AM-1 PM by appointment. 15% premium, 5.3% tax per terms; as-is, untested unless stated.",
+    "status": "auction",
+    "target": null,
+    "history": "https://hibid.com/catalog/797949/gwynns-island-tool-sale",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Auction listing checked; bid may change",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Ridgid R250SFA nailer - lot 7",
+    "cat": [
+      "Local Auctions & Surplus",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Doodlebugs / HiBid",
+    "price": 5,
+    "prior": null,
+    "low": null,
+    "url": "https://hibid.com/lot/333017187/ridgid-r250sfa-nailer",
+    "notes": "Condition not independently verified; preliminary high bid, not purchase price. Gwynn VA, closes Dec 4; pickup Dec 6 10 AM-1 PM by appointment. 15% premium, 5.3% tax per terms; as-is, untested unless stated.",
+    "status": "auction",
+    "target": null,
+    "history": "https://hibid.com/catalog/797949/gwynns-island-tool-sale",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Auction listing checked; bid may change",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Epson EcoTank ET-2800 / ET-2803",
+    "cat": [
+      "Convertible EcoTank",
+      "Electronics",
+      "Sublimation & Heat Transfer"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Epson+EcoTank+ET-2800+%2F+ET-2803",
+    "notes": "Conversion; new, never filled with regular ink. Budget separate sublimation ink and transfer paper. Target is provisional, not a historical low. Conversion-related damage may not be covered by warranty.",
+    "status": "target",
+    "target": 150,
+    "history": "",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Watch target only; no offer verified",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Epson SureColor F170",
+    "cat": [
+      "Electronics",
+      "Native Sublimation Printers",
+      "Sublimation & Heat Transfer"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Epson+SureColor+F170",
+    "notes": "Native sublimation. Target is provisional, not a historical low. Conversion-related damage may not be covered by warranty.",
+    "status": "target",
+    "target": 300,
+    "history": "",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Watch target only; no offer verified",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Sawgrass SG500",
+    "cat": [
+      "Electronics",
+      "Native Sublimation Printers",
+      "Sublimation & Heat Transfer"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Sawgrass+SG500",
+    "notes": "Native sublimation; compare ink bundle and refill costs. Target is provisional, not a historical low. Conversion-related damage may not be covered by warranty.",
+    "status": "target",
+    "target": 350,
+    "history": "",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Watch target only; no offer verified",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Epson EcoTank ET-15000",
+    "cat": [
+      "Convertible EcoTank",
+      "Electronics",
+      "Sublimation & Heat Transfer"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Epson+EcoTank+ET-15000",
+    "notes": "Wide-format conversion; new, never filled with regular ink. Budget separate ink and paper. Target is provisional, not a historical low. Conversion-related damage may not be covered by warranty.",
+    "status": "target",
+    "target": 350,
+    "history": "",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Watch target only; no offer verified",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Sawgrass SG1000",
+    "cat": [
+      "Electronics",
+      "Native Sublimation Printers",
+      "Sublimation & Heat Transfer"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Sawgrass+SG1000",
+    "notes": "Native wide-format sublimation; compare bundles. Target is provisional, not a historical low. Conversion-related damage may not be covered by warranty.",
+    "status": "target",
+    "target": 700,
+    "history": "",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Watch target only; no offer verified",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Epson SureColor F570 / F570 Pro",
+    "cat": [
+      "Electronics",
+      "Native Sublimation Printers",
+      "Sublimation & Heat Transfer"
+    ],
+    "store": "Various",
+    "price": null,
+    "prior": null,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Epson+SureColor+F570+%2F+F570+Pro",
+    "notes": "Native 24-inch sublimation; watch clearance and liquidation. Target is provisional, not a historical low. Conversion-related damage may not be covered by warranty.",
+    "status": "target",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-27 17:06 ET",
+    "verification": "Watch target only; no offer verified",
+    "link_type": "search fallback"
+  },
+  {
+    "name": "Worx WG547.9 cordless leaf blower",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 44.99,
+    "prior": 80.09,
+    "low": 44.99,
+    "url": "https://www.amazon.com/dp/B07M7L6FJP",
+    "notes": "New seven-year tracked low on Nov 27, previously $49.99; prior Black Friday low $58.20. Bare tool, no battery or charger. Tracker checked 5:12 PM ET. No coupon indicated; confirm cart, availability and shipping.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/worx-wg547-9/",
+    "snapshot": "2026-11-27 18:10 ET",
+    "verification": "Price tracker checked Nov 27; retailer checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "DeWalt DWFP12231 pneumatic brad nailer",
+    "cat": [
+      "DIY",
+      "Tools",
+      "Woodworking"
+    ],
+    "store": "Amazon",
+    "price": 60,
+    "prior": 102.35,
+    "low": 49,
+    "url": "https://www.amazon.com/dp/B00AK4CY7S",
+    "notes": "18 gauge, 5/8 to 2 inch brads; requires compressor. Matches 2025 Black Friday low; all-time tracked low $49 in 2018. Tracker checked 11:37 AM ET. No coupon indicated; confirm cart, availability and shipping.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/dewalt-dwfp12231/",
+    "snapshot": "2026-11-27 18:10 ET",
+    "verification": "Price tracker checked Nov 27; retailer checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "EGO LB5302 530 CFM leaf blower kit",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 125.37,
+    "prior": 179,
+    "low": 125.37,
+    "url": "https://www.amazon.com/dp/B06Y52TZB2",
+    "notes": "Nine-year tracked low set Nov 23, matches today; includes 2.5 Ah battery and charger. Last Black Friday low $179. Tracker checked 5:57 PM ET. No coupon indicated; confirm cart, availability and shipping.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/ego-lb5302/",
+    "snapshot": "2026-11-27 18:10 ET",
+    "verification": "Price tracker checked Nov 27; retailer checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Greenworks CS24L03-00 24V 6-inch pruning chainsaw (bare tool)",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 59.99,
+    "prior": 99.89,
+    "low": 59.99,
+    "url": "https://www.amazon.com/dp/B0FBRCSJD9",
+    "notes": "Matches 17-month tracked low set Nov 23; 90-day typical range $84.99-$99.89; last Black Friday low $79.99. Battery and charger excluded. ToolBuck checked 6:17 PM ET. No coupon indicated. Confirm checkout and shipping.",
+    "status": "offer",
+    "history": "https://toolbuck.com/tool/greenworks-cs24l03-00/",
+    "verification": "Tracker confirmed Nov 27; retailer checkout not verified",
+    "link_type": "model listing",
+    "snapshot": "2026-11-27 18:35 ET",
+    "target": null
+  },
+  {
+    "name": "Daylight Smart Go UN1370 rechargeable task lamp",
+    "cat": [
+      "Art & Craft Supplies",
+      "Bookbinding",
+      "DIY",
+      "Workshop Lighting"
+    ],
+    "store": "Amazon",
+    "price": 35.03,
+    "prior": 74.1,
+    "low": null,
+    "url": "https://www.amazon.com/dp/B09CFNHL4Z",
+    "notes": "ArtSnag reported $35.03 Nov 26 vs $74.10 Nov 17; Jacksons $66.99; prior is a recorded price, not a long-run average. 95+ CRI, rechargeable. Free shipping reported; no coupon indicated. ASIN identified via third-party product listing; retailer checkout not verified; full historical low unknown.",
+    "status": "lead",
+    "history": "https://artsnag.com/items/daylight-company-smart-go-portable-lamp-white/",
+    "verification": "Tracker-reported price; exact retailer checkout unverified",
+    "link_type": "model listing",
+    "snapshot": "2026-11-27 18:35 ET",
+    "target": null
+  },
+  {
+    "name": "Clearprint 1000H 10101139 drafting vellum 30 in x 20 yd",
+    "cat": [
+      "Art & Craft Supplies",
+      "Bookbinding",
+      "Paper & Bookbinding Supplies"
+    ],
+    "store": "Amazon",
+    "price": 35.5,
+    "prior": 64.83,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=Clearprint+1000H+10101139+30+inch+20+yard+drafting+vellum",
+    "notes": "ArtSnag recorded $35.50 Nov 25, previous $64.83; Blick and Michaels also listed $64.83 in tracker. 100% cotton translucent drafting paper, 60 gsm. Limited stock and free shipping reported; no coupon indicated. Direct Amazon link could not be recovered. Historical low unknown.",
+    "status": "lead",
+    "history": "https://artsnag.com/items/clearprint-1000h-drafting-vellum-roll-white-30-in-x-20-yd/",
+    "verification": "Tracker-reported price; retailer checkout unverified",
+    "link_type": "search fallback",
+    "snapshot": "2026-11-27 18:35 ET",
+    "target": null
+  }
+]
