@@ -3665,5 +3665,46 @@
     "snapshot": "2026-11-28 10:31 ET",
     "verification": "Official current Black Friday coupon and exact SKU independent tracked history checked Nov 28; local stock/checkout unverified",
     "link_type": "model listing"
+  },
+  {
+    "name": "CENTRAL MACHINERY 70065 1500W steam cleaner kit",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Workshop Machinery"
+    ],
+    "store": "Harbor Freight",
+    "price": 79.99,
+    "prior": 129.99,
+    "low": 79.99,
+    "url": "https://www.harborfreight.com/1500-watt-steam-cleaner-kit-70065.html",
+    "notes": "38.5% below usual street price; prior tracked low $89.99. 41 oz tank, 8 ft 8 in hose, brushes and extension wands; 3.9/5 from 301 reviews. Official listing shows Add to Cart at $79.99; sale through Nov 30, no membership needed. Coupon page https://go.harborfreight.com/coupons/2026/11/184735-70065/ lists code 100000000 if required; stacking not verified. Shipping and final checkout stock unconfirmed.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/70065",
+    "snapshot": "2026-11-28 11:46 ET",
+    "verification": "Official current product page shows online price and Add to Cart; independent price record back to Jan 2024 shows new low; checkout not tested.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "HFT 42367 super glue 3-pack",
+    "cat": [
+      "DIY",
+      "Art Supplies",
+      "Craft Supplies",
+      "3D Printing"
+    ],
+    "store": "Harbor Freight",
+    "price": 0.59,
+    "prior": 1.99,
+    "low": 0.59,
+    "url": "https://www.harborfreight.com/super-glue-3-pack-42367.html",
+    "notes": "70.4% below usual tracked price, previous low $0.87. Three 0.07 oz tubes. Official listing shows Add to Cart at $0.59; ground shipping only in contiguous US, so best as cart add-on. Sale through Nov 30; no membership needed. Coupon https://go.harborfreight.com/coupons/2026/11/184735-42367/ lists code 100000000 if required; stacking, shipping total and final checkout stock unconfirmed.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/42367",
+    "snapshot": "2026-11-28 11:46 ET",
+    "verification": "Official product price and Add to Cart checked, independent price tracker confirms new low; checkout not tested.",
+    "link_type": "model listing"
   }
 ]
