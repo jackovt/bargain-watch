@@ -3465,5 +3465,106 @@
     "snapshot": "2026-11-28 09:06 ET",
     "verification": "Retailer page checked Nov 28: price and advertised stock/shipping verified; historical low, checkout total and fit unverified",
     "link_type": "model listing"
+  },
+  {
+    "name": "Dremel 2200-5 VersaFlame butane torch",
+    "cat": [
+      "Art & Craft Supplies",
+      "DIY",
+      "Metalworking",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 41.99,
+    "prior": 51.13,
+    "low": 41.99,
+    "url": "https://www.amazon.com/dp/B0F2VYVKGQ",
+    "notes": "Matches 19-month tracked low set Nov 19; 17.9% below $51.13 reference (tracker rounds using its median to 17%); last Black Friday low $43.59. Multipurpose craft torch. Fuel and shipping restrictions may apply. No coupon reported; confirm seller, availability, shipping and price at checkout.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/dremel-2200-5/",
+    "snapshot": "2026-11-28 08:47 ET",
+    "verification": "ToolBuck exact-model price and tracked low checked Nov 28; direct Amazon page could not be fetched, checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Greenworks HT40L210-00 40V 26-inch hedge trimmer kit",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 139.99,
+    "prior": 209.99,
+    "low": 139.99,
+    "url": "https://www.amazon.com/dp/B0FBRBVQF4",
+    "notes": "Includes 2.0Ah battery and charger per kit listing; matches 17-month tracked low set Nov 19; 33% below normal, last Black Friday $149.99. No coupon reported; confirm seller, availability, shipping and price at checkout.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/greenworks-ht40l210-00/",
+    "snapshot": "2026-11-28 08:52 ET",
+    "verification": "ToolBuck exact-model price and tracked low checked Nov 28; direct Amazon page could not be fetched, checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Greenworks HT40L01-00 40V 26-inch hedge trimmer bare tool",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 99.99,
+    "prior": 149.99,
+    "low": 99.99,
+    "url": "https://www.amazon.com/dp/B0FBRC9N8C",
+    "notes": "Bare tool; matches 17-month tracked low set Nov 23; 33% below normal, last Black Friday $111.97. No coupon reported; confirm seller, availability, shipping and price at checkout.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/greenworks-ht40l01-00/",
+    "snapshot": "2026-11-28 10:07 ET",
+    "verification": "ToolBuck exact-model price and tracked low checked Nov 28; direct Amazon page could not be fetched, checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Greenworks PS80L212 80V 10-inch pole saw kit",
+    "cat": [
+      "DIY",
+      "Outdoor Power Equipment",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 189.99,
+    "prior": 279.99,
+    "low": 189.99,
+    "url": "https://www.amazon.com/dp/B0CN6GWL8L",
+    "notes": "2.0Ah kit; matches three-year tracked low set Nov 19; 32% below normal; last Black Friday $199.99. No coupon reported; confirm seller, availability, shipping and price at checkout.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/greenworks-ps80l212/",
+    "snapshot": "2026-11-28 08:52 ET",
+    "verification": "ToolBuck exact-model price and tracked low checked Nov 28; direct Amazon page could not be fetched, checkout not independently verified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Klein 65148HD KNECT 44-piece 3/8-inch impact socket set",
+    "cat": [
+      "Automotive Tools",
+      "DIY",
+      "Tools"
+    ],
+    "store": "Amazon",
+    "price": 99.98,
+    "prior": 129.98,
+    "low": 99.98,
+    "url": "https://www.amazon.com/dp/B0GHZV62MT",
+    "notes": "Deep and shallow sockets. Matches lowest price over ten months of tracking; 23% below normal. Tracker shows 11 occurrences at or below this price; not a new all-time record. No coupon reported; confirm seller, availability, shipping and price at checkout.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/klein-65148hd/",
+    "snapshot": "2026-11-28 04:02 ET",
+    "verification": "ToolBuck exact-model price and tracked low checked Nov 28; direct Amazon page could not be fetched, checkout not independently verified",
+    "link_type": "model listing"
   }
 ]
