@@ -3566,5 +3566,104 @@
     "snapshot": "2026-11-28 04:02 ET",
     "verification": "ToolBuck exact-model price and tracked low checked Nov 28; direct Amazon page could not be fetched, checkout not independently verified",
     "link_type": "model listing"
+  },
+  {
+    "name": "Magnetic Hook Set 98502 4-pack",
+    "cat": [
+      "Workshop Organization",
+      "Garage Storage"
+    ],
+    "store": "Harbor Freight",
+    "price": 1.89,
+    "prior": 4.99,
+    "low": 1.89,
+    "url": "https://go.harborfreight.com/coupons/2026/11/184735-98502/",
+    "notes": "Previous tracked low $2.00. 4.75 lb advertised magnetic pull; useful for hanging light accessories on steel cabinets. Coupon through Nov 30, no membership needed. Local stock and shipping not verified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/98502",
+    "snapshot": "2026-11-28 10:31 ET",
+    "verification": "Official current Black Friday coupon and exact SKU independent tracked history checked Nov 28; local stock/checkout unverified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "HAUL-MASTER 40729 10-inch pneumatic tire with steel hub",
+    "cat": [
+      "DIY",
+      "Workshop Organization",
+      "Useful Hardware"
+    ],
+    "store": "Harbor Freight",
+    "price": 4.89,
+    "prior": 9.99,
+    "low": 4.89,
+    "url": "https://go.harborfreight.com/coupons/2026/11/184735-30900/",
+    "notes": "Previous public tracked low $8.49; over four years of tracking. Useful for shop carts and hand trucks; confirm axle and load specifications; not for highway use. Coupon through Nov 30, no membership needed. Local stock and shipping not verified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/40729",
+    "snapshot": "2026-11-28 10:31 ET",
+    "verification": "Official current Black Friday coupon and exact SKU independent tracked history checked Nov 28; local stock/checkout unverified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "BRAUN 59535 900 lumen rechargeable swivel-head flashlight",
+    "cat": [
+      "Tools",
+      "Workshop Lighting",
+      "Electronics"
+    ],
+    "store": "Harbor Freight",
+    "price": 13.79,
+    "prior": 24.99,
+    "low": 13.79,
+    "url": "https://www.harborfreight.com/900-lumen-rechargeable-swivel-head-led-flashlight-59535.html",
+    "notes": "Prior tracked low $14.99. Magnetic base and 90-degree pivot head. Current shelf $22.99, 40% off in store only through Nov 30, automatic at register, no stacking, no membership required: https://go.harborfreight.com/coupons/2026/11/184735-001/. Local stock unverified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/59535",
+    "snapshot": "2026-11-28 10:31 ET",
+    "verification": "Official current Black Friday coupon and exact SKU independent tracked history checked Nov 28; local stock/checkout unverified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "BRAUN 71150 800 lumen rechargeable LED shop work light",
+    "cat": [
+      "Tools",
+      "Workshop Lighting",
+      "Electronics"
+    ],
+    "store": "Harbor Freight",
+    "price": 20.99,
+    "prior": 37.99,
+    "low": 20.99,
+    "url": "https://www.harborfreight.com/800-lumen-rechargeable-led-shop-work-light-71150.html",
+    "notes": "Prior tracked low $22.79. USB-C rechargeable, rotating head and magnet. Current shelf $34.99, 40% off in store only through Nov 30, automatic at register, no stacking, no membership required: https://go.harborfreight.com/coupons/2026/11/184735-001/. Local stock unverified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/71150",
+    "snapshot": "2026-11-28 10:31 ET",
+    "verification": "Official current Black Friday coupon and exact SKU independent tracked history checked Nov 28; local stock/checkout unverified",
+    "link_type": "model listing"
+  },
+  {
+    "name": "MERLIN 58544 3/8-inch x 25 ft rubber air hose",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Pneumatic Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 9.98,
+    "prior": 14.99,
+    "low": 9.74,
+    "url": "https://go.harborfreight.com/coupons/2026/11/184735-58544/",
+    "notes": "Previous public coupon low $11.99; tracker history contains a lower $9.74 members-only price on Feb 4 2026, so $9.98 is a public-price record, not an absolute all-membership low. 1/4-inch NPT fittings; check spray gun fittings. Coupon through Nov 30, no membership required. Local stock and shipping not verified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/58544",
+    "snapshot": "2026-11-28 10:31 ET",
+    "verification": "Official current Black Friday coupon and exact SKU independent tracked history checked Nov 28; local stock/checkout unverified",
+    "link_type": "model listing"
   }
 ]
