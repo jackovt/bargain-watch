@@ -3365,5 +3365,85 @@
     "link_type": "search fallback",
     "snapshot": "2026-11-27 18:35 ET",
     "target": null
+  },
+  {
+    "target": null,
+    "history": "https://toolbuck.com/tool/klein-55604/",
+    "snapshot": "2026-11-28 07:17 ET",
+    "link_type": "model listing",
+    "name": "Klein Tools 55604 rolling tool backpack",
+    "cat": [
+      "Tools",
+      "Tool Storage",
+      "Workshop Organization"
+    ],
+    "store": "Amazon",
+    "price": 99.99,
+    "prior": 168,
+    "low": 99.99,
+    "url": "https://www.amazon.com/dp/B0BL1QZ9ZC",
+    "notes": "Morning report: four-year tracker record low; prior Black Friday low $161.65. 28 pockets, wheels and retractable handle. No coupon reported; shipping and checkout availability unconfirmed. Reference $168 from morning report, not independently established long-run average.",
+    "status": "offer",
+    "verification": "Previously reported tracker record low; not independently rechecked in publishing run"
+  },
+  {
+    "target": 80,
+    "history": "",
+    "snapshot": "2026-11-28 08:10 ET",
+    "link_type": "model listing",
+    "name": "FLEXIMOUNTS OHK44B-E black 4x4 overhead garage rack",
+    "cat": [
+      "Garage Storage",
+      "Workshop Organization",
+      "Overhead Garage Storage"
+    ],
+    "store": "Lowe's",
+    "price": 88.99,
+    "prior": null,
+    "low": null,
+    "url": "https://www.lowes.com/pd/5016728219",
+    "notes": "48 x 48 in nominal dimensions, 350 lb advertised capacity, 22–40 in adjustable drop, eight hooks, 26.4 in ceiling brackets. Listing showed expired Nov 25 promotion; confirm checkout price. Shipping only reported; pickup unavailable. Actual outside dimensions and compatibility with Kobalt racks not confirmed.",
+    "status": "lead",
+    "verification": "Morning report listing; historical low and current checkout price unverified"
+  },
+  {
+    "target": 100,
+    "history": "",
+    "snapshot": "2026-11-28 08:10 ET",
+    "link_type": "Google Shopping search fallback",
+    "name": "STORKING KH-DDHJ 4x8 overhead garage rack frame",
+    "cat": [
+      "Garage Storage",
+      "Workshop Organization",
+      "Overhead Garage Storage"
+    ],
+    "store": "Retailer unverified",
+    "price": 83.99,
+    "prior": 104.99,
+    "low": null,
+    "url": "https://www.google.com/search?tbm=shop&q=STORKING+KH-DDHJ+4x8",
+    "notes": "Frame only; decking separately required and may put total above $100. Nominal 48 x 96 in platform, advertised 750 lb capacity, 28–41 in drop. Verify mounting requirements, decking specification, actual outside dimensions and shipping.",
+    "status": "lead",
+    "verification": "Morning report cites Nov 27 tracker price; retailer checkout and historical low unverified"
+  },
+  {
+    "target": 80,
+    "history": "",
+    "snapshot": "2026-11-28 08:10 ET",
+    "link_type": "model listing",
+    "name": "SafeRacks MR-4x4-HRT hammertone overhead garage rack",
+    "cat": [
+      "Garage Storage",
+      "Workshop Organization",
+      "Overhead Garage Storage"
+    ],
+    "store": "SafeRacks",
+    "price": 79.99,
+    "prior": null,
+    "low": null,
+    "url": "https://saferacks.com/products/4-x-4-overhead-garage-storage-rack",
+    "notes": "Sold out per morning report; restock candidate only. Hammertone rather than black; outside dimensions, mounting requirements, shipping and Kobalt compatibility not confirmed.",
+    "status": "lead",
+    "verification": "Previously reported manufacturer listing; sold out; historical low unverified"
   }
 ]
