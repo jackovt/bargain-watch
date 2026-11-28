@@ -3706,5 +3706,26 @@
     "snapshot": "2026-11-28 11:46 ET",
     "verification": "Official product price and Add to Cart checked, independent price tracker confirms new low; checkout not tested.",
     "link_type": "model listing"
+  },
+  {
+    "name": "MERLIN 58173 digital tire inflator",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Pneumatic Tools",
+      "Automotive"
+    ],
+    "store": "Harbor Freight",
+    "price": 14.99,
+    "prior": 29.99,
+    "low": 14.99,
+    "url": "https://www.harborfreight.com/digital-tire-inflator-58173.html",
+    "notes": "50% below typical tracked $29.99; previous low $16.99 before this Black Friday promotion. Compressor attachment (not a standalone pump); 150 PSI gauge, 18-inch hose, two tire chucks, two AAA batteries included, 4.7/5 from 1,181 reviews. Official product page shows Add to Cart at $14.99. Public offer through Nov 30; coupon page https://go.harborfreight.com/coupons/2026/11/184735-58173/ lists code 100000000 if needed. Shipping, stacking and final checkout stock not tested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/58173",
+    "snapshot": "2026-11-28 12:52 ET",
+    "verification": "Official online sale price and Add to Cart checked Nov 28; independent price history since June 2022 verifies record low; checkout not tested.",
+    "link_type": "model listing"
   }
 ]
