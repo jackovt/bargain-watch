@@ -3849,5 +3849,68 @@
     "snapshot": "2026-11-28 15:17 ET",
     "verification": "Official online category listing and public coupon corroborate price and online ordering; independent history since June 2022 confirms tied low.",
     "link_type": "model listing"
+  },
+  {
+    "name": "CHICAGO ELECTRIC 39664 premium welding gloves",
+    "cat": [
+      "Welding",
+      "Metalworking",
+      "Safety & PPE",
+      "DIY"
+    ],
+    "store": "Harbor Freight",
+    "price": 3.98,
+    "prior": 7.29,
+    "low": 3.98,
+    "url": "https://www.harborfreight.com/welding-gloves-39664.html",
+    "notes": "45.4% below current typical $7.29; previous public low $3.99 (2025). 14-inch cowhide, flannel lining, one size. Public sale through Nov 30, coupon https://go.harborfreight.com/coupons/2026/11/184735-39664/ code 100000000 if needed. Shipping and stacking not tested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/39664",
+    "snapshot": "2026-11-28 15:48 ET",
+    "verification": "Current retailer model page shows $3.98 and Add to Cart. Independent tracker with price history since June 2022 confirms new low.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "MERLIN 58543 3/8-inch x 50 ft rubber air hose",
+    "cat": [
+      "Tools",
+      "Pneumatic Tools",
+      "Painting & Finishing",
+      "DIY"
+    ],
+    "store": "Harbor Freight",
+    "price": 14.99,
+    "prior": 24.99,
+    "low": 14.99,
+    "url": "https://www.harborfreight.com/38-in-x-50-ft-rubber-air-hose-14-in-npt-fittings-58543.html",
+    "notes": "40% below usual $24.99; matches tracked public low reached April 2026 and August 2025. Historical member-only low $14.29 on Feb 4, 2026; low field is public price. 300 PSI max, 1/4-inch NPT brass male fittings; shipping weight 8.14 lb. Public coupon through Nov 30 https://go.harborfreight.com/coupons/2026/11/184735-58543/ code 100000000 if needed. Shipping and stacking untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/58543",
+    "snapshot": "2026-11-28 15:48 ET",
+    "verification": "Official model listing shows $14.99 and Add to Cart; independent tracker confirms tied public low.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "FRANKLIN 56760 folding 2-step steel stool",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Workshop Organization",
+      "Garage Storage"
+    ],
+    "store": "Harbor Freight",
+    "price": 19.99,
+    "prior": 31.99,
+    "low": 19.99,
+    "url": "https://www.harborfreight.com/2-step-steel-stool-56760.html",
+    "notes": "37.5% below usual $31.99; ties tracked low reached October 2024 (also advertised May 2021). 225 lb working load, indoor use only, folds to 2.25-inch depth. Public coupon through Nov 30 https://go.harborfreight.com/coupons/2026/11/184735-56760/ code 100000000 if needed. Shipping and stacking untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/56760",
+    "snapshot": "2026-11-28 15:48 ET",
+    "verification": "Official model page displays $19.99 and Add to Cart; independent Black Friday tracker confirms tied low.",
+    "link_type": "model listing"
   }
 ]
