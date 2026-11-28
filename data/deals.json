@@ -3971,5 +3971,45 @@
     "notes": "25% below historical usual $19.99, not 40% (recent shelf increase to $24.99). Ties public tracked low reached in prior years. T-style automotive (blue); 300 PSI max, 1/4-inch NPT, 10 plugs and 4 couplers. Choose matching fitting profile. Public sale through Nov 30; coupon https://go.harborfreight.com/coupons/2026/11/184735-57628/ code 100000000 if needed. Shipping and stacking untested.",
     "history": "https://hardtowait.com/item/57629",
     "verification": "Official product listing shows $14.99 and Add to Cart; public coupon and independent price history confirm tied low."
+  },
+  {
+    "store": "Rockler",
+    "status": "offer",
+    "target": null,
+    "snapshot": "2026-11-28 17:31 ET",
+    "link_type": "model listing",
+    "name": "Titebond III Ultimate Wood Glue 1415 quart (32 oz), Rockler 28724",
+    "cat": [
+      "Woodworking",
+      "DIY",
+      "Art & Craft Supplies"
+    ],
+    "price": 8.5,
+    "prior": 15.99,
+    "low": 5.99,
+    "url": "https://www.rockler.com/titebondtrade-iii-ultimate-wood-glue-optional-sizes",
+    "notes": "Select quart item 28724. 47% below recent $15.99 Amazon street price and 50% below Rockler regular $16.99; long-run Amazon average $13.35 (36% savings), all-time tracked low $5.99 on July 11, 2017; not a record. Sale ends Nov 29, no coupon required. Rockler standard shipping $7.99 on orders up to $15 makes one bottle $16.49 before tax; best added to a larger order. FREE99 was advertised for email subscribers on $99+ orders Nov 26; current code and checkout not verified.",
+    "history": "https://pricehistory.app/p/titebond-iii-ultimate-wood-glue-32-oz-IcoT1xmb",
+    "verification": "Retailer displays quart $8.50 and Add to Cart; Amazon tracker confirms recent $15.99 and long-run low. Final delivery and stacking not verified."
+  },
+  {
+    "store": "Lowe's",
+    "status": "offer",
+    "target": null,
+    "snapshot": "2026-11-28 17:31 ET",
+    "link_type": "model listing",
+    "name": "DeWalt DWAF110SETTG TOUGH GRIP 110-piece screwdriver bit set",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Useful Hardware"
+    ],
+    "price": 24.98,
+    "prior": 39.98,
+    "low": 24.98,
+    "url": "https://www.lowes.com/pd/DEWALT-TOUGH-GRIP-Screwdriver-Bit-Set-110-Piece/5015379691",
+    "notes": "37.5% below documented Aug 2026 $39.98 offer; 16.7% below June/Nov 2026 $29.98 deals; beats Dec 6 2024 $25.98 Slickdeals https://slickdeals.net/f/17971098-110-piece-dewalt-tough-grip-screwdriver-bit-set-25-98-free-in-store-pickup-at-lowe-s by $1. Lowest observed among checked listings, not proven absolute all-time low. Impact-ready 1/4-inch bits and connectable cases; no modular ratchet handle included. No coupon indicated. Retailer advertises free shipping over $45 subject to exclusions, actual delivery to buyer and checkout not tested.",
+    "history": "https://www.dealnews.com/products/De-Walt/De-Walt-110-Piece-Tough-Grip-Screwdriver-Bit-Set/485225.html",
+    "verification": "Exact model $24.98, shipping stock and Add to Cart shown on retailer page; historical comparisons from DealNews, Slickdeals and 731 Woodworks."
   }
 ]
