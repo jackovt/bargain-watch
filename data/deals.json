@@ -3727,5 +3727,67 @@
     "snapshot": "2026-11-28 12:52 ET",
     "verification": "Official online sale price and Add to Cart checked Nov 28; independent price history since June 2022 verifies record low; checkout not tested.",
     "link_type": "model listing"
+  },
+  {
+    "name": "DeWalt DCW600B 20V MAX XR brushless compact router (bare tool)",
+    "cat": [
+      "Tools",
+      "Woodworking",
+      "DIY",
+      "Power Tools"
+    ],
+    "store": "Ace Tool Group",
+    "price": 89,
+    "prior": 159.95,
+    "low": 89,
+    "url": "https://www.acetool.com/products/dewalt-dcw600b-20v-max-xr-compact-router",
+    "notes": "44.4% below ToolBuck's Nov 11 Amazon usual price of $159.95; that benchmark is dated, not an Ace Tool historical average. Today's Amazon tracker price is $109 (new tracked Amazon low; previous $119), while an Aug 11 Fasteners Inc deal was $119 before possible $10 new-customer coupon. $89 is lowest observed across these checked sources, not an independently tracked all-retailer record. Ace Tool lists in stock, usually ships within 24 hours, free shipping over $99; no coupon shown, shipping/tax and checkout untested. Fixed base, 1/4 in collet, 16,000–27,000 RPM; no battery or charger.",
+    "status": "offer",
+    "target": null,
+    "history": "https://toolbuck.com/tool/dewalt-dcw600b/",
+    "snapshot": "2026-11-28 14:27 ET",
+    "verification": "Retailer product page shows $89 and Add to cart/in stock; independent Amazon price history and current Black Friday tracker compared; no seller-specific historical record claimed.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "TOOLBOX 64395 disposable blue shop towels, 55 count",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Workshop Organization",
+      "Craft Supplies"
+    ],
+    "store": "Harbor Freight",
+    "price": 1.89,
+    "prior": 3.49,
+    "low": 1.89,
+    "url": "https://www.harborfreight.com/disposable-blue-shop-towels-64395.html",
+    "notes": "45.8% below usual tracked $3.49, 50% below current regular $3.79. Previous tracked low $1.98 before Black Friday. 55 towels, 11 x 9.4 in. Official product shows Add to Cart at $1.89. Public sale through Nov 30, coupon page https://go.harborfreight.com/coupons/2026/11/184735-64395/ lists code 100000000 if needed. Shipping, limits, stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/64395",
+    "snapshot": "2026-11-28 14:27 ET",
+    "verification": "Current product listing and online Add to Cart verified; independent history since June 2022 confirms new low.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Harbor Freight 70599 pressure washer stubby spray gun",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Automotive"
+    ],
+    "store": "Harbor Freight",
+    "price": 19.99,
+    "prior": 26.99,
+    "low": 19.99,
+    "url": "https://www.harborfreight.com/pressure-washer-stubby-spray-gun-70599.html",
+    "notes": "25.9% below usual $26.99; previous tracked low $21.24 before event. Up to 5000 PSI, 1/4 in outlet, includes 3/8 in quick connector and M22-14/M22-15 hose fittings. Confirm compatibility. Public sale through Nov 30, coupon page https://go.harborfreight.com/coupons/2026/11/184735-70599/ lists code 100000000 if needed. Add to Cart displayed at sale price; shipping, stacking and checkout not tested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/70599",
+    "snapshot": "2026-11-28 14:27 ET",
+    "verification": "Current official online product listing checked; independent price history since July 2024 confirms record low.",
+    "link_type": "model listing"
   }
 ]
