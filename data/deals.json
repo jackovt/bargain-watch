@@ -3789,5 +3789,65 @@
     "snapshot": "2026-11-28 14:27 ET",
     "verification": "Current official online product listing checked; independent price history since July 2024 confirms record low.",
     "link_type": "model listing"
+  },
+  {
+    "name": "PITTSBURGH 69546 metric 3/8-inch drive hex socket set, 6-piece",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Automotive"
+    ],
+    "store": "Harbor Freight",
+    "price": 4.96,
+    "prior": 8.99,
+    "low": 4.96,
+    "url": "https://www.harborfreight.com/38-in-drive-metric-hex-socket-set-6-piece-67891.html",
+    "notes": "44.8% below typical $8.99 before October increase to $10.99; prior tracked low $4.99. Sizes 4, 5, 6, 7, 8, 10 mm. Chrome-vanadium steel; limited lifetime warranty. Public sale through Nov 30, coupon https://go.harborfreight.com/coupons/2026/11/184735-69546/ code 100000000 if needed. Shipping, stacking and checkout not tested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/69546",
+    "snapshot": "2026-11-28 15:17 ET",
+    "verification": "Official listing shows $4.96 and Add to Cart; independent price history since June 2022 confirms new low.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "PITTSBURGH 69547 SAE 3/8-inch drive hex socket set, 6-piece",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Automotive"
+    ],
+    "store": "Harbor Freight",
+    "price": 4.96,
+    "prior": 8.99,
+    "low": 4.96,
+    "url": "https://www.harborfreight.com/38-in-drive-sae-hex-socket-set-6-piece-67892.html",
+    "notes": "44.8% below typical $8.99 before October increase to $10.99; prior tracked low $4.99. Sizes 5/32 through 3/8 inch. Chrome-vanadium steel; limited lifetime warranty. Public sale through Nov 30, coupon https://go.harborfreight.com/coupons/2026/11/184735-69546/ code 100000000 if needed. Shipping, stacking and checkout not tested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/69547",
+    "snapshot": "2026-11-28 15:17 ET",
+    "verification": "Official listing shows $4.96 and Add to Cart; independent price history since June 2022 confirms new low.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "HERCULES 64661 18-inch tool bag with 28 pockets",
+    "cat": [
+      "Tools",
+      "Workshop Organization",
+      "DIY"
+    ],
+    "store": "Harbor Freight",
+    "price": 14.99,
+    "prior": 24.99,
+    "low": 14.99,
+    "url": "https://www.harborfreight.com/18-in-tool-bag-with-28-pockets-64661.html",
+    "notes": "40% below usual $24.99, matches tracked low also reached Black Friday 2024 and 2025. Official current category page https://www.harborfreight.com/tool-storage-organization/tool-boxes-bags-belts.html shows $14.99 and Add to Cart. Direct model listing search snapshot older; use official online coupon https://go.harborfreight.com/coupons/2026/11/184735-64661/ code 100000000 if needed, through Nov 30. Shipping, stacking and checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/64661",
+    "snapshot": "2026-11-28 15:17 ET",
+    "verification": "Official online category listing and public coupon corroborate price and online ordering; independent history since June 2022 confirms tied low.",
+    "link_type": "model listing"
   }
 ]
