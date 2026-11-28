@@ -3912,5 +3912,64 @@
     "snapshot": "2026-11-28 15:48 ET",
     "verification": "Official model page displays $19.99 and Add to Cart; independent Black Friday tracker confirms tied low.",
     "link_type": "model listing"
+  },
+  {
+    "store": "Harbor Freight",
+    "status": "offer",
+    "target": null,
+    "snapshot": "2026-11-28 16:40 ET",
+    "link_type": "model listing",
+    "name": "PITTSBURGH 62304 1/2-inch drive SAE and metric socket set, 21-piece",
+    "cat": [
+      "Tools",
+      "DIY"
+    ],
+    "price": 17.99,
+    "prior": 29.99,
+    "low": 17.99,
+    "url": "https://www.harborfreight.com/12-in-drive-sae-and-metric-high-visibility-socket-set-21-piece-62304.html?utm_campaign=go_related&utm_content=item_62304&utm_medium=referral&utm_source=go",
+    "notes": "40% below usual, ties August 17, 2026 tracked low. 72-tooth ratchet, 20 chrome-vanadium sockets (SAE 3/8–15/16 in and metric 10–24 mm); lifetime hand-tool guarantee. Public sale through Nov 30; coupon https://go.harborfreight.com/coupons/2026/11/184735-62304/ code 100000000 if needed. Shipping and stacking untested.",
+    "history": "https://hardtowait.com/item/62304",
+    "verification": "Official product page displays $17.99 and Add to Cart; independent tracker confirms usual price and tied historical low."
+  },
+  {
+    "store": "Harbor Freight",
+    "status": "offer",
+    "target": null,
+    "snapshot": "2026-11-28 16:40 ET",
+    "link_type": "model listing",
+    "name": "MERLIN 57628 1/4-inch color-coded industrial coupler and plug set, 14-piece",
+    "cat": [
+      "Tools",
+      "Pneumatic Tools",
+      "DIY"
+    ],
+    "price": 14.99,
+    "prior": 19.99,
+    "low": 14.99,
+    "url": "https://www.harborfreight.com/14-in-color-coded-industrial-coupler-and-plug-set-14-piece-57628.html?event_id=184735",
+    "notes": "25% below historical usual $19.99, not 40% (recent shelf increase to $24.99). Ties public tracked low reached in prior years. I/M industrial (red); 300 PSI max, 1/4-inch NPT, 10 plugs and 4 couplers. Choose matching fitting profile. Public sale through Nov 30; coupon https://go.harborfreight.com/coupons/2026/11/184735-57628/ code 100000000 if needed. Shipping and stacking untested.",
+    "history": "https://hardtowait.com/item/57628",
+    "verification": "Official product listing shows $14.99 and Add to Cart; public coupon and independent price history confirm tied low."
+  },
+  {
+    "store": "Harbor Freight",
+    "status": "offer",
+    "target": null,
+    "snapshot": "2026-11-28 16:40 ET",
+    "link_type": "model listing",
+    "name": "MERLIN 57629 1/4-inch color-coded automotive coupler and plug set, 14-piece",
+    "cat": [
+      "Tools",
+      "Pneumatic Tools",
+      "DIY"
+    ],
+    "price": 14.99,
+    "prior": 19.99,
+    "low": 14.99,
+    "url": "https://www.harborfreight.com/14-in-color-coded-automotive-coupler-and-plug-set-14-piece-57629.html",
+    "notes": "25% below historical usual $19.99, not 40% (recent shelf increase to $24.99). Ties public tracked low reached in prior years. T-style automotive (blue); 300 PSI max, 1/4-inch NPT, 10 plugs and 4 couplers. Choose matching fitting profile. Public sale through Nov 30; coupon https://go.harborfreight.com/coupons/2026/11/184735-57628/ code 100000000 if needed. Shipping and stacking untested.",
+    "history": "https://hardtowait.com/item/57629",
+    "verification": "Official product listing shows $14.99 and Add to Cart; public coupon and independent price history confirm tied low."
   }
 ]
