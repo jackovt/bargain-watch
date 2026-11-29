@@ -4131,5 +4131,48 @@
     "snapshot": "2026-11-28 21:31 ET",
     "verification": "Exact retailer model and current category listing both show $39.99 with Add to Cart; public coupon and historical prices verified.",
     "link_type": "model listing"
+  },
+  {
+    "name": "Two grey metal mail room shelving units — lot 226-54857",
+    "cat": [
+      "Garage Storage",
+      "Local Auctions & Surplus",
+      "Shelving & Racks",
+      "Workshop Organization"
+    ],
+    "store": "AllSurplus — Commonwealth of Virginia",
+    "price": 1,
+    "prior": null,
+    "low": null,
+    "url": "https://prod-seo.allsurplus.com/en/asset/54857/226",
+    "notes": "Opening/minimum bid for both, not fixed purchase price. Two gray metal units, each listed 86 in H x 48 in W, 24 in shelves; good/working with slight wear. Capacity and manufacturer unknown. Closes Dec 4, 2026 at 10:17 AM ET, subject to extension. 12.5% premium ($1.13 at $1 bid before tax); pickup only in downtown Richmond by appointment at least 24 hours in advance, within ten business days of buyer certificate; buyer loads, no assistance. As-is. No comparable exact-model price history.",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-28 23:31 ET",
+    "verification": "Auction lot listing checked today; displayed minimum bid, condition, dimensions, premium and removal terms verified; final bid may rise.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Drafting table with functional built-in light — lot 226-54967",
+    "cat": [
+      "Art & Craft Supplies",
+      "Art & Paper Storage",
+      "Bookbinding",
+      "Local Auctions & Surplus",
+      "Workshop Organization"
+    ],
+    "store": "AllSurplus — Commonwealth of Virginia",
+    "price": 50,
+    "prior": null,
+    "low": null,
+    "url": "https://prod-seo.allsurplus.com/en/asset/54967/226",
+    "notes": "Opening/minimum bid, not fixed purchase price. Used in fair condition; built-in light reported functional; disassembly required. Dimensions, maker and load rating not stated; not a verified lathe bench. Closes Dec 2, 2026 at 10:27 AM ET, subject to extension. 12.5% premium ($56.25 total before tax at $50 bid). Downtown Richmond pickup only, 24th floor, by appointment at least 24 hours ahead, within ten business days of buyer certificate; buyer disassembles and loads, no assistance. As-is. Exact model price history unavailable.",
+    "status": "auction",
+    "target": null,
+    "history": "",
+    "snapshot": "2026-11-28 23:31 ET",
+    "verification": "Auction lot listing checked today; displayed minimum bid, condition, premium and removal terms verified; final bid may rise.",
+    "link_type": "model listing"
   }
 ]
