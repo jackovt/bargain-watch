@@ -4252,5 +4252,43 @@
     "snapshot": "2026-11-29 13:35 ET",
     "verification": "Manufacturer exact 1.75 mm 1 kg pages display $18 and Add to cart; natural 21 and white 54 units shown in page snapshots. Independent tracker documents natural $30 to $18; white older retailer snapshot $30. Price and stock can change.",
     "link_type": "model listing"
+  },
+  {
+    "name": "COEX Transition Mystery Color PETG CX13-0000-18-1KG 1.75 mm 1 kg filament",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "COEX 3D",
+    "price": 12,
+    "prior": 20,
+    "low": 12,
+    "url": "https://coex3d.com/products/transition-mystery-color-petg",
+    "notes": "40% below the $20 tracked Nov 7. $12 first seen Nov 25; limited tracker history, not a lifetime low. Color is unpredictable and can gradually change within a spool. Three $18 color-selected ASA plus two $12 mystery PETG would total $78 before tax with advertised free shipping, if both materials are needed. Sale through Nov 30: https://coex3d.com/pages/black-friday-cyber-monday-2026 . Advertised contiguous-US shipping $9 under $75, free at $75+; one spool $21, five $69, seven $84 before tax. No coupon or cart used; checkout total unverified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://filamentradar.eu/us/filamento/62008",
+    "snapshot": "2026-11-29 14:20 ET",
+    "verification": "Exact manufacturer page shows $12, 1.75 mm, 1 kg, Add to Cart and 139 units in the page snapshot; stock can change. Independent tracker corroborates the price history.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "COEX Transition Mystery Color ASA Prime CX04-0000-18-1KG 1.75 mm 1 kg filament",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "COEX 3D",
+    "price": 12,
+    "prior": 20,
+    "low": 12,
+    "url": "https://coex3d.com/products/transition-mystery-color-asa",
+    "notes": "40% below the $20 tracked Nov 7. $12 first seen Nov 25; limited tracker history, not a lifetime low. UV-stabilized ASA; color is unpredictable and can gradually change within a spool. Manufacturer technical data calls for an enclosure; use appropriate ventilation. Four $18 color-selected ASA plus one $12 mystery ASA would be $84 before tax with advertised free shipping. Sale through Nov 30: https://coex3d.com/pages/black-friday-cyber-monday-2026 . Advertised contiguous-US shipping $9 under $75, free at $75+; one spool $21, five $69, seven $84 before tax. No coupon or cart used; checkout total unverified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://filamentradar.eu/us/filamento/61626",
+    "snapshot": "2026-11-29 14:20 ET",
+    "verification": "Exact manufacturer page shows $12, 1.75 mm, 1 kg, Add to Cart and 123 units in the page snapshot; stock can change. Independent tracker corroborates the price history.",
+    "link_type": "model listing"
   }
 ]
