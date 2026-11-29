@@ -4174,5 +4174,43 @@
     "snapshot": "2026-11-28 23:31 ET",
     "verification": "Auction lot listing checked today; displayed minimum bid, condition, premium and removal terms verified; final bid may rise.",
     "link_type": "model listing"
+  },
+  {
+    "name": "Anycubic Kobra 4 3D printer (single color) + free 1-in-1 filament hub",
+    "cat": [
+      "3D Printers",
+      "3D Printing"
+    ],
+    "store": "Anycubic US",
+    "price": 179,
+    "prior": 199,
+    "low": 179,
+    "url": "https://us.anycubic3d.com/products/kobra-4-3d-printer",
+    "notes": "10% below documented prior US store $199, not the advertised $379 reference. Lowest US store price tracked by Tinker Signal since Sep 28, 2026; first hit Nov 20. 260 x 260 x 260 mm open-frame printer; select free filament hub option, no coupon needed at listed price. Free express shipping advertised, ships in 24 hours; 1-year printer warranty. Checkout, tax and any extra coupon stacking untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://www.tinkersignal.com/price-tracker/ ; https://new3dprinters.com/anycubic-kobra-4-release-date-price",
+    "snapshot": "2026-11-29 02:06 ET",
+    "verification": "Official US product page checked Nov 29, shows $179, free hub option, Add to cart and shipping estimate. Limited tracking window; no lifetime-low claim.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "Anycubic Kobra 4 Combo (4 colors, ACE 2 Pro) + free 1-in-1 filament hub",
+    "cat": [
+      "3D Printers",
+      "3D Printing"
+    ],
+    "store": "Anycubic US",
+    "price": 279,
+    "prior": 299,
+    "low": 279,
+    "url": "https://us.anycubic3d.com/products/kobra-4-combo-3d-printer",
+    "notes": "6.7% below documented Oct 17 US street price $299; earlier US anniversary price $349. Lowest documented price found, not a lifetime record claim. 260 x 260 x 260 mm open-frame printer, 4-color ACE 2 Pro with 65 C active drying; select free 1-in-1 hub option, no coupon needed at listed price. Free express shipping advertised; printer ships in 24 hours, separate accessories may ship later. 1-year printer warranty. Checkout, tax and any extra coupon stacking untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://new3dprinters.com/anycubic-kobra-4-release-date-price ; https://us.anycubic3d.com/pages/anniversary-sale ; https://printerdrops.com/best/under-300",
+    "snapshot": "2026-11-29 02:06 ET",
+    "verification": "Official US product page checked Nov 29, shows $279, free hub option, Add to cart and shipping estimate. Previous $299 US price independently documented; all-time history not established.",
+    "link_type": "model listing"
   }
 ]
