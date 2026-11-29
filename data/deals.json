@@ -4233,5 +4233,24 @@
     "snapshot": "2026-11-29 10:47 ET",
     "verification": "Black and white exact retailer listings show $289.99 and Add to Cart; public coupon and historical matching price verified.",
     "link_type": "model listing"
+  },
+  {
+    "name": "COEX ASA Prime CX04-0100-18-1KG natural 1.75 mm 1 kg filament (white alternate)",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "COEX 3D",
+    "price": 18,
+    "prior": 30,
+    "low": 18,
+    "url": "https://coex3d.com/products/natural-asa-prime",
+    "notes": "40% below independently documented $30 price on Nov 7; tracker low $18 first seen Nov 25, tracking began Nov 7, 2026, not a lifetime low. White CX04-0200-18-1KG also $18: https://coex3d.com/products/white-asa-prime (older retailer listing likewise $30). Made in Wisconsin; UV-resistant ASA for outdoor functional parts. Use suitable enclosure and ventilation. Automatic sale through Nov 30: https://coex3d.com/pages/black-friday-cyber-monday-2026 ; $9 contiguous US shipping under $75, free at $75+, five 1 kg spools $90 before tax with advertised free shipping. No coupon required; bulk discount stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://filamentradar.eu/us/filamento/61643",
+    "snapshot": "2026-11-29 13:35 ET",
+    "verification": "Manufacturer exact 1.75 mm 1 kg pages display $18 and Add to cart; natural 21 and white 54 units shown in page snapshots. Independent tracker documents natural $30 to $18; white older retailer snapshot $30. Price and stock can change.",
+    "link_type": "model listing"
   }
 ]
