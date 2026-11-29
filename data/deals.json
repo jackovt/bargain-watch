@@ -4111,5 +4111,25 @@
     "snapshot": "2026-11-28 20:19 ET",
     "verification": "Exact retailer model shows $119.99 and Add to Cart; public coupon and tracked historical prices verified.",
     "link_type": "model listing"
+  },
+  {
+    "name": "HERCULES 56458 HE011 3 amp 5-inch random orbit palm sander",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Woodworking"
+    ],
+    "store": "Harbor Freight",
+    "price": 39.99,
+    "prior": 59.99,
+    "low": 39.99,
+    "url": "https://www.harborfreight.com/3-amp-5-in-random-orbit-palm-sander-with-soft-start-56458.html",
+    "notes": "33.3% below recent regular $59.99; 27.3% below older $54.99 street price. Matches public historical low recorded in 2024 and 2025; member-only historical low $35.99. Corded 3 amp, six speeds, up to 13,000 OPM, dust bag, standard 5-inch hook-and-loop discs. Public sale through Nov 30; coupon https://go.harborfreight.com/coupons/2026/11/184735-56458/ if needed. Shipping, stacking and checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/56458",
+    "snapshot": "2026-11-28 21:31 ET",
+    "verification": "Exact retailer model and current category listing both show $39.99 with Add to Cart; public coupon and historical prices verified.",
+    "link_type": "model listing"
   }
 ]
