@@ -4031,5 +4031,85 @@
     "snapshot": "2026-11-28 18:43 ET",
     "verification": "Official exact SKU page displays $44.99 and Add to Cart; public coupon and tracked price changes support new non-member low since 2022.",
     "link_type": "model listing"
+  },
+  {
+    "name": "BLACK WIDOW 56152 Professional HVLP 1.7 mm gravity-feed spray gun (side fan control)",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Metalworking"
+    ],
+    "store": "Harbor Freight",
+    "price": 119.99,
+    "prior": 179.99,
+    "low": 119.99,
+    "url": "https://www.harborfreight.com/professional-hvlp-gravity-feed-spray-gun-with-side-fan-control-17-mm-nozzle-56152.html",
+    "notes": "33.3% below normal $179.99; previous public tracked low $129.99; $119.99 is new public tracked low since 2022. For primer and base coats. Paint cup sold separately, compressor required, three-year warranty. Public coupon through Nov 30: https://go.harborfreight.com/coupons/2026/11/184735-56152/ code 100000000 if needed. Shipping, stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/56152",
+    "snapshot": "2026-11-28 20:19 ET",
+    "verification": "Exact retailer model shows $119.99 and Add to Cart; public coupon and tracked historical prices verified.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "BLACK WIDOW 59825 Professional HVLP 1.7 mm gravity-feed spray gun (rear fan control)",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Metalworking"
+    ],
+    "store": "Harbor Freight",
+    "price": 119.99,
+    "prior": 179.99,
+    "low": 119.99,
+    "url": "https://www.harborfreight.com/professional-hvlp-gravity-feed-air-spray-gun-with-rear-fan-control-17-mm-nozzle-59825.html",
+    "notes": "33.3% below normal $179.99; previous public tracked low $129.99; $119.99 is new public tracked low since 2024. For primer and base coats. Paint cup sold separately, compressor required, three-year warranty. Public coupon through Nov 30: https://go.harborfreight.com/coupons/2026/11/184735-56152/ code 100000000 if needed. Shipping, stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/59825",
+    "snapshot": "2026-11-28 20:19 ET",
+    "verification": "Exact retailer model shows $119.99 and Add to Cart; public coupon and tracked historical prices verified.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "BLACK WIDOW 56153 Professional HTE 1.3 mm gravity-feed spray gun (side fan control)",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Metalworking"
+    ],
+    "store": "Harbor Freight",
+    "price": 119.99,
+    "prior": 179.99,
+    "low": 119.99,
+    "url": "https://www.harborfreight.com/professional-hte-gravity-feed-spray-gun-with-side-fan-control-13-mm-nozzle-56153.html",
+    "notes": "33.3% below normal $179.99; previous public tracked low $129.99; $119.99 is new public tracked low since 2022. Matches earlier member-only low. For top/clear coats. Paint cup sold separately, compressor required, three-year warranty. Public coupon through Nov 30: https://go.harborfreight.com/coupons/2026/11/184735-56152/ code 100000000 if needed. Shipping, stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/56153",
+    "snapshot": "2026-11-28 20:19 ET",
+    "verification": "Exact retailer model shows $119.99 and Add to Cart; public coupon and tracked historical prices verified.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "BLACK WIDOW 70412 Professional HTE 1.3 mm gravity-feed spray gun (rear fan control)",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Metalworking"
+    ],
+    "store": "Harbor Freight",
+    "price": 119.99,
+    "prior": 179.99,
+    "low": 119.99,
+    "url": "https://www.harborfreight.com/professional-hte-gravity-feed-air-spray-gun-with-rear-fan-control-13-mm-nozzle-70412.html",
+    "notes": "33.3% below normal $179.99; previous public tracked low $129.99; $119.99 is new public tracked low since 2024. For top/clear coats. Paint cup sold separately, compressor required, three-year warranty. Public coupon through Nov 30: https://go.harborfreight.com/coupons/2026/11/184735-56152/ code 100000000 if needed. Shipping, stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/70412",
+    "snapshot": "2026-11-28 20:19 ET",
+    "verification": "Exact retailer model shows $119.99 and Add to Cart; public coupon and tracked historical prices verified.",
+    "link_type": "model listing"
   }
 ]
