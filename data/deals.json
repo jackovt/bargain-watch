@@ -4212,5 +4212,26 @@
     "snapshot": "2026-11-29 02:06 ET",
     "verification": "Official US product page checked Nov 29, shows $279, free hub option, Add to cart and shipping estimate. Previous $299 US price independently documented; all-time history not established.",
     "link_type": "model listing"
+  },
+  {
+    "name": "YUKON 56613 46-inch 9-drawer rolling storage cabinet with wood top (black)",
+    "cat": [
+      "Garage Storage",
+      "Tool Storage",
+      "Workshop Organization",
+      "Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 289.99,
+    "prior": 359.99,
+    "low": 289.99,
+    "url": "https://www.harborfreight.com/46-in-9-drawer-mobile-storage-cabinet-with-wood-top-black-56613.html",
+    "notes": "19.4% below regular $359.99; matches documented public low from March 2024 (https://go.harborfreight.com/coupons/2024/03/182367-56613/), not a new all-time low. Usual previous sale around $299.99. 46-1/4 x 18-1/4 x 37-1/8 in overall, 186.5 lb empty, 1200 lb listed working load, two 200 lb and seven 100 lb drawers, two locking swivel casters, wood top. Useful rolling workbench/storage; lathe footprint, top load, mounting and vibration stability not verified. White 57439 also $289.99: https://www.harborfreight.com/46-in-9-drawer-mobile-storage-cabinet-with-wood-top-white-57439.html ; same coupon lists blue 57440, red 57805, gray 74081 (other colors' online stock unverified). Public coupon through Nov 30: https://go.harborfreight.com/coupons/2026/11/184735-56613/ code 100000000 if needed. 209 lb shipping weight; freight, local pickup stock, stacking and checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/56613 ; https://go.harborfreight.com/coupons/2024/03/182367-56613/",
+    "snapshot": "2026-11-29 10:47 ET",
+    "verification": "Black and white exact retailer listings show $289.99 and Add to Cart; public coupon and historical matching price verified.",
+    "link_type": "model listing"
   }
 ]
