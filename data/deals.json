@@ -4290,5 +4290,62 @@
     "snapshot": "2026-11-29 14:20 ET",
     "verification": "Exact manufacturer page shows $12, 1.75 mm, 1 kg, Add to Cart and 123 units in the page snapshot; stock can change. Independent tracker corroborates the price history.",
     "link_type": "model listing"
+  },
+  {
+    "name": "COEX Transition Mystery Color PLA CX02-0000-18-1KG 1.75 mm 1 kg filament",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "COEX 3D",
+    "price": 10.2,
+    "prior": 17,
+    "low": 10.2,
+    "url": "https://coex3d.com/products/mystery-color-pla",
+    "notes": "40% below actual Nov 13 $17 price; 32% below Nov 7 $15 price. First tracked low Nov 25; history starts Nov 7, not a lifetime low. Virgin PLA from color changeovers, color varies gradually. Automatic sale through Nov 30; $9 shipping under $75, free at $75+ contiguous US; eight spools $81.60 before tax with advertised free shipping. No coupon required; checkout/stacking untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://filamentradar.eu/us/filamento/62011",
+    "snapshot": "2026-11-29 19:34 ET",
+    "verification": "Exact manufacturer listing shows 1.75 mm, 1 kg, $10.20, Add to cart and 24 units in page snapshot; independent tracker confirms history.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "3D-Fuel ReFuel Standard PLA+ A15R0 1.75 mm 1 kg recycled filament",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "3D Universe",
+    "price": 11.48,
+    "prior": 19.9,
+    "low": 11.48,
+    "url": "https://shop3duniverse.com/products/refuel-3d-fuel-recycled-standard-or-tough-pro-pla-1-75mm?variant=50794730127680",
+    "notes": "42.3% below Nov 7 tracked $19.90; low first tracked Nov 21, limited history since Nov 7. Standard PLA+ 1 kg, not Tough Pro or 4 kg. Reprocessed production scrap, random color, sold as-is. Four spools $45.92 before tax; retailer advertises free lower-48 shipping on orders over $35 with exceptions. No coupon shown; end date, stacking and checkout unverified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://filamentradar.eu/us/filamento/57528",
+    "snapshot": "2026-11-29 19:34 ET",
+    "verification": "Exact retailer variant page shows $11.48, SKU A15R0, Standard PLA+ 1 kg, in stock and Add to cart; independent tracker confirms price history.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "3D-Fuel ReFuel Pro PCTG E45R0 1.75 mm 1 kg recycled filament",
+    "cat": [
+      "3D Printing",
+      "Filament"
+    ],
+    "store": "3D Universe",
+    "price": 14.48,
+    "prior": 24.95,
+    "low": 14.48,
+    "url": "https://shop3duniverse.com/collections/newest-products/products/refuel-3d-fuel-recycled-pro-pctg-1-75mm",
+    "notes": "42.0% below Nov 7 tracked $24.95; low first tracked Nov 21, limited history since Nov 7. Reprocessed production scrap, random color, sold as-is. PCTG is a tougher copolyester alternative to PETG; recommended nozzle 260–280 C, bed 70–80 C, verify printer temperature suitability. Three spools $43.44 before tax; retailer advertises free lower-48 shipping on orders over $35 with exceptions. No coupon shown; end date, stacking and checkout unverified.",
+    "status": "offer",
+    "target": null,
+    "history": "https://filamentradar.eu/us/filamento/57501",
+    "snapshot": "2026-11-29 19:34 ET",
+    "verification": "Exact retailer listing shows $14.48, SKU E45R0, Pro PCTG 1 kg, in stock and Add to cart; independent tracker confirms price history.",
+    "link_type": "model listing"
   }
 ]
