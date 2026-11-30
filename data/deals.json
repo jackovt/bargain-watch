@@ -4347,5 +4347,26 @@
     "snapshot": "2026-11-29 19:34 ET",
     "verification": "Exact retailer listing shows $14.48, SKU E45R0, Pro PCTG 1 kg, in stock and Add to cart; independent tracker confirms price history.",
     "link_type": "model listing"
+  },
+  {
+    "name": "CHICAGO ELECTRIC 60662 80-watt plastic welding iron kit",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Useful Hardware",
+      "Art & Craft Supplies"
+    ],
+    "store": "Harbor Freight",
+    "price": 9.94,
+    "prior": 19.99,
+    "low": 9.94,
+    "url": "https://www.harborfreight.com/80-watt-iron-plastic-welding-kit-60662.html",
+    "notes": "50.3% below actual usual $19.99, matches April 2026 public low in price record dating to June 2022. Includes plastic repair rods, steel mesh, stand and brush; 525 F maximum, designed for compatible thermoplastics such as PP, TPO and TEO, not metal welding. Public sale through Nov 30. Displayed sale price without coupon; official coupon https://go.harborfreight.com/coupons/2026/11/184735-60662/ lists code 100000000 if needed. Shipping, stacking and final checkout untested.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/60662",
+    "snapshot": "2026-11-29 22:52 ET",
+    "verification": "Official exact SKU 60662 product page displays $9.94 and Add to Cart; official public coupon and independent dated price history confirm tied tracked low.",
+    "link_type": "model listing"
   }
 ]
