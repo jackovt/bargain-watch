@@ -5047,5 +5047,85 @@
     "snapshot": "2026-11-30 17:17 ET",
     "verification": "Exact model retailer page crawled today showed price, Add to Cart and Ship To Home Available; earlier same-condition retailer listings corroborate comparison. No independently established lifetime low.",
     "link_type": "model listing"
+  },
+  {
+    "name": "RYOBI LINK STM818 ONE+ battery shelf (factory blemished)",
+    "cat": [
+      "Workshop Organization",
+      "Garage Storage",
+      "Tool Storage"
+    ],
+    "store": "Direct Tools Factory Outlet",
+    "price": 7,
+    "prior": 13.99,
+    "low": null,
+    "url": "https://www.directtoolsoutlet.com/products/stm818",
+    "notes": "Four 18V battery slots, 20 lb capacity, LINK wall rail required (not included). Earlier same-condition sale $9.80. Factory blemished, unused with possible cosmetic imperfections. Online Cyber Monday sale through Nov 30 11:59 PM ET; free flat-rate ship-to-home shipping advertised, oversized exclusions; no stacking, limit 5 like items; final checkout untested. Historical normal transaction price and lifetime low unknown; comparison is to earlier same-condition advertised outlet regular price.",
+    "status": "offer",
+    "target": null,
+    "history": "https://www.directtoolsoutlet.com/collections/garage-storage",
+    "snapshot": "2026-11-30 20:15 ET",
+    "verification": "Exact US model retailer page crawled today showed sale price, Add to Cart and Ship To Home Available. Earlier same-condition retailer listing corroborates comparison.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "RYOBI LINK STM460 2-in-1 shelving bracket (factory blemished)",
+    "cat": [
+      "Workshop Organization",
+      "Garage Storage",
+      "Tool Storage"
+    ],
+    "store": "Direct Tools Factory Outlet",
+    "price": 5.5,
+    "prior": 10.99,
+    "low": null,
+    "url": "https://www.directtoolsoutlet.com/products/stm460",
+    "notes": "25 lb per bracket; for lumber, rods and compatible 21-inch LINK shelving. One bracket per package; two needed for one shelf, three for two adjacent shelves. Earlier same-condition sale $7.70. Factory blemished, unused with possible cosmetic imperfections. Online Cyber Monday sale through Nov 30 11:59 PM ET; free flat-rate ship-to-home shipping advertised, oversized exclusions; no stacking, limit 5 like items; final checkout untested. Historical normal transaction price and lifetime low unknown; comparison is to earlier same-condition advertised outlet regular price.",
+    "status": "offer",
+    "target": null,
+    "history": "https://www.directtoolsoutlet.com/collections/seasonal-two",
+    "snapshot": "2026-11-30 20:15 ET",
+    "verification": "Exact US model retailer page crawled today showed sale price, Add to Cart and Ship To Home Available. Earlier same-condition retailer listing corroborates comparison.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "RYOBI ONE+ PCL631B 18V hybrid LED panel light (factory blemished, bare tool)",
+    "cat": [
+      "Workshop Lighting",
+      "Tools",
+      "DIY"
+    ],
+    "store": "Direct Tools Factory Outlet",
+    "price": 42.5,
+    "prior": 84.99,
+    "low": null,
+    "url": "https://www.directtoolsoutlet.com/products/pcl631b",
+    "notes": "3000 lumens, rotating panels, tripod mount; runs on extension cord or separately purchased ONE+ battery. Three-year limited warranty. Earlier same-condition sale $59.50. Factory blemished, unused with possible cosmetic imperfections. Online Cyber Monday sale through Nov 30 11:59 PM ET; free flat-rate ship-to-home shipping advertised, oversized exclusions; no stacking, limit 5 like items; final checkout untested. Historical normal transaction price and lifetime low unknown; comparison is to earlier same-condition advertised outlet regular price.",
+    "status": "offer",
+    "target": null,
+    "history": "https://www.directtoolsoutlet.com/en-th/products/pcl631b",
+    "snapshot": "2026-11-30 20:15 ET",
+    "verification": "Exact US model retailer page crawled today showed sale price, Add to Cart and Ship To Home Available. Earlier same-condition retailer listing corroborates comparison.",
+    "link_type": "model listing"
+  },
+  {
+    "name": "RYOBI ONE+ P317 18V 3/8-inch crown stapler (factory blemished, bare tool)",
+    "cat": [
+      "Tools",
+      "DIY",
+      "Art & Craft Supplies"
+    ],
+    "store": "Direct Tools Factory Outlet",
+    "price": 45,
+    "prior": 89.99,
+    "low": null,
+    "url": "https://www.directtoolsoutlet.com/products/p317",
+    "notes": "Accepts Arrow T50 staples 1/4 to 9/16 inch long, adjustable depth and wire/screen guide. Separate battery and charger required. Earlier same-condition sale $63.00. Factory blemished, unused with possible cosmetic imperfections. Online Cyber Monday sale through Nov 30 11:59 PM ET; free flat-rate ship-to-home shipping advertised, oversized exclusions; no stacking, limit 5 like items; final checkout untested. Historical normal transaction price and lifetime low unknown; comparison is to earlier same-condition advertised outlet regular price.",
+    "status": "offer",
+    "target": null,
+    "history": "https://www.directtoolsoutlet.com/en-gr/products/p317",
+    "snapshot": "2026-11-30 20:15 ET",
+    "verification": "Exact US model retailer page crawled today showed sale price, Add to Cart and Ship To Home Available. Earlier same-condition retailer listing corroborates comparison.",
+    "link_type": "model listing"
   }
 ]
