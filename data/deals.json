@@ -5127,5 +5127,25 @@
     "snapshot": "2026-11-30 20:15 ET",
     "verification": "Exact US model retailer page crawled today showed sale price, Add to Cart and Ship To Home Available. Earlier same-condition retailer listing corroborates comparison.",
     "link_type": "model listing"
+  },
+  {
+    "name": "HAUL-MASTER 63094 400 lb. working-load 1 in. x 15 ft. ratcheting tie-downs, 4-pack",
+    "cat": [
+      "Useful Hardware",
+      "DIY",
+      "Automotive Tools"
+    ],
+    "store": "Harbor Freight",
+    "price": 5.96,
+    "prior": 12.99,
+    "low": 5.96,
+    "url": "https://www.harborfreight.com/400-lb-capacity-1-in-x-15-ft-ratcheting-tie-downs-4-pack-63094.html?event_id=184911",
+    "notes": "54.1% below tracked usual $12.99, matches historical low (also reached June and October 2026). Official public coupon 46470081 through Dec 6, 2026: https://go.harborfreight.com/coupons/under10/2026/11/184911-63094/. Retailer page shows $12.99 and Add to Cart; $5.96 is the advertised coupon price, not a verified checkout total. Shipping, local stock, and stacking unverified. Four 15-ft straps, 400 lb working load each, 1200 lb break strength; not for commercial use.",
+    "status": "offer",
+    "target": null,
+    "history": "https://hardtowait.com/item/63094",
+    "snapshot": "2026-12-05 21:55 ET",
+    "verification": "Current official coupon with code and online coupon terms, current exact retailer listing with Add to Cart, independently tracked prior price and low corroborated by Dec 4 report. Actual coupon application at checkout untested; tracker previously flagged in-store only.",
+    "link_type": "model listing"
   }
 ]
